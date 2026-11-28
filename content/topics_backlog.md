@@ -7,6 +7,9 @@ buradan silinip `topics_used.md`'ye taşınmalıdır.
 
 - Meta Advantage+ kampanyaları — otomasyon ne zaman işe yarar
 - Catalog Feed Rules — Stok ve Fiyat Değişimine Göre Otomatik Ürün Filtreleme
+- Meta Pixel Consent Mode ve KVKK/GDPR Uyumlu İzleme — Rıza Onayı Sonrası Veri Kaybını CAPI ile Telafi Etme
+- Instagram Keşfet (Explore) ve Reels Networkü Yerleşim Maliyeti — Organik Sinyal Reklam CPM'ini Nasıl Düşürür
+- Meta Ads Bulk Kural ve Toplu Düzenleme (Bulk Edit) — Çoklu Kampanya Yönetiminde Hata Önleme Eşikleri
 
 ## Yeni Konu Üretme Kuralları
 Havuz azaldığında yeni konular şu kritere göre üretilir:
