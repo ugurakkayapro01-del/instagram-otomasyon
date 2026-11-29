@@ -1,69 +1,65 @@
 {
-  "topic": "Reklam Seti Underdelivery (Düşük Teslim) Sorunu — Teklif, Kitle Boyutu ve Bütçe Eşiği Üçgeniyle Çözme",
-  "is_new_topic": true,
-  "new_backlog_candidates": [
-    "Meta Pixel Consent Mode ve KVKK/GDPR Uyumlu İzleme — Rıza Onayı Sonrası Veri Kaybını CAPI ile Telafi Etme",
-    "Instagram Keşfet (Explore) ve Reels Networkü Yerleşim Maliyeti — Organik Sinyal Reklam CPM'ini Nasıl Düşürür",
-    "Meta Ads Bulk Kural ve Toplu Düzenleme (Bulk Edit) — Çoklu Kampanya Yönetiminde Hata Önleme Eşikleri"
-  ],
-  "special_kind": "tier",
+  "topic": "Meta Pixel Consent Mode ve KVKK/GDPR Uyumlu İzleme — Rıza Onayı Sonrası Veri Kaybını CAPI ile Telafi Etme",
+  "is_new_topic": false,
+  "new_backlog_candidates": [],
+  "special_kind": "risk",
   "slides": [
     {
       "kind": "hook",
-      "tag": "REKLAM TESLİM SORUNU",
-      "title": "Bütçeni Harcamıyor mu?\nSorun **Teklif** Değil.",
-      "subtitle": "Underdelivery'nin gerçek nedeni genelde gözden kaçan 3 eşik."
+      "tag": "VERİ GİZLİLİĞİ • CAPI",
+      "title": "Kullanıcı 'Reddet' Dedi.\nPixel'in **Gördüğü** Bitti mi?",
+      "subtitle": "KVKK/GDPR rıza onayı reklam verisini silmiyor — doğru kurulumla CAPI üzerinden telafi ediliyor."
     },
     {
       "kind": "light",
-      "num_label": "İpucu 01 / 07",
-      "icon": "⚠️",
-      "title": "Underdelivery Nedir, Neden Önemli?",
-      "body": "Reklam seti günlük bütçesinin %70'inden azını harcıyorsa 'underdelivery' durumundasın. Bu, algoritmanın yeterli dönüşüm sinyali toplayamadığı anlamına gelir. Sonuç: öğrenme evresi asla bitmez, CPA stabil olmaz.",
+      "num_label": "Bilgi 01/07",
+      "icon": "🔒",
+      "title": "Consent Mode İki Kapıyı Aynı Anda Yönetir",
+      "body": "Consent Mode, kullanıcının çerez onayına göre Pixel'in (tarayıcı) ve CAPI'nin (sunucu) veri gönderimini ayrı ayrı kontrol eder. Kullanıcı 'Reddet' derse Pixel susar ama CAPI, izin verilen anonim/hashlenmiş veriyle çalışmaya devam edebilir.",
       "is_checklist": false,
-      "pill": "Harcama oranı %70 altındaysa teşhis zamanı."
+      "pill": "Rıza = açık/kapalı switch, veri kaybı = yönetilebilir risk"
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "Sinyal 01",
-      "icon": "🔍",
-      "title": "Underdelivery'nin 4 Kök Nedeni",
-      "inner_html": "<div class=\"tier-row best\"><span class=\"tier-rank\">01</span><span class=\"tdesc\">Dar Kitle — 500K Altı Erişim</span></div><div class=\"tier-row\"><span class=\"tier-rank\">02</span><span class=\"tdesc\">Düşük Bid Cap / Cost Cap</span></div><div class=\"tier-row\"><span class=\"tier-rank\">03</span><span class=\"tdesc\">Sıkı Frekans Sınırı (Cap)</span></div><div class=\"tier-row\"><span class=\"tier-rank\">04</span><span class=\"tdesc\">Dar Zaman Planlaması (Dayparting)</span></div>",
-      "pill": "Her neden farklı çözüm gerektirir."
+      "num_label": "Sinyal 02/07",
+      "icon": "⚠️",
+      "title": "Rıza Onay Oranına Göre Veri Kaybı Riski",
+      "inner_html": "<div class=\"risk-row\"><div class=\"risk-dot high\"></div><div><span class=\"thr-badge\">%60+ Onay</span><span class=\"hl\">Pixel verisi yeterli, CAPI destekleyici rol üstlenir</span></div></div><div class=\"risk-row\"><div class=\"risk-dot med\"></div><div><span class=\"thr-badge warn\">%30-60 Onay</span><span class=\"hl\">Hibrit model zorunlu, deduplication kritik hale gelir</span></div></div><div class=\"risk-row\"><div class=\"risk-dot danger\"></div><div><span class=\"thr-badge danger\">%30 Altı Onay</span><span class=\"hl\">CAPI birincil kaynak olmalı, Pixel yalnızca yedek</span></div></div>",
+      "pill": "Onay oranını haftalık takip et, eşik aşılınca kurulumu değiştir"
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 03 / 07",
-      "icon": "🎯",
-      "title": "Kitle Boyutu Eşiğini Doğru Ayarla",
-      "body": "Broad hedefleme kullanıyorsan minimum 500.000-1.000.000 kişilik erişim hedefle. Daraltılmış interest hedeflemede bu sayı 300.000'in altına düşerse algoritma yeterli örneklem bulamaz ve teslim düşer.",
+      "num_label": "Adım 03/07",
+      "icon": "🧩",
+      "title": "Reddedilen Veri Yok Sayılmaz, Hashlenir",
+      "body": "Kullanıcı reddettiğinde email/telefon gibi kişisel veriler SHA-256 ile hashlenerek CAPI'ye gönderilir — ham veri asla taşınmaz. event_id aynı olay için hem Pixel hem CAPI'den gelirse Meta bunu tek olay sayar, çift sayım önlenir.",
       "is_checklist": false,
-      "pill": "Erişim 300K altındaysa kitleyi genişlet."
+      "pill": "Hashleme + event_id = yasal uyum ve veri bütünlüğü birlikte"
     },
     {
       "kind": "light",
-      "num_label": "İpucu 04 / 07",
-      "icon": "💰",
-      "title": "Teklif ve Bütçe Oranını Dengele",
-      "body": "Cost Cap kullanıyorsan tavan, hedef CPA'nın en az 1.2-1.5 katı olmalı. Günlük bütçe, hedef CPA'nın en az 10 katını karşılamıyorsa sistem teklif verecek yeterli alan bulamaz.",
-      "is_checklist": false,
-      "pill": "Bütçe < 10x CPA ise teslim durur."
+      "num_label": "Bilgi 04/07",
+      "icon": "🎯",
+      "title": "Her Event'i Değil, Kritik Olanları Önceliklendir",
+      "body": "Purchase ve Lead event'leri her zaman CAPI ile yedeklenir\nViewContent ve AddToCart gibi üst huni event'leri rıza onayına bırakılabilir\nOffline Conversions ile mağaza içi satışlar aynı CAPI akışına dahil edilir",
+      "is_checklist": true,
+      "pill": "Önceliği gelire en yakın event'e ver, geri kalanı esnet"
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 05 / 07",
-      "icon": "🚫",
-      "title": "En Büyük Hata: Aynı Anda Çoklu Düzeltme",
-      "body": "Kitle, teklif ve bütçeyi aynı gün değiştirmek öğrenme evresini sıfırlar. Tek seferde tek değişken düzelt, 3-4 gün bekle, sonucu ölç.",
+      "num_label": "Uyarı 05/07",
+      "icon": "🚨",
+      "title": "En Büyük Hata: Rızayı Es Geçip Pixel'i Kapatmak",
+      "body": "Consent Mode kurulmadan sadece reddedilen kullanıcılar için Pixel'i tamamen durdurmak, CAPI köprüsünü de devre dışı bırakır. Bu durumda optimizasyon verisi sıfırlanır, Meta algoritması rastgele hedeflemeye döner.",
       "is_checklist": false,
-      "pill": "Tek değişken, 3-4 gün bekleme kuralı."
+      "pill": "Pixel'i kapatma, Consent Mode ile yönlendir"
     },
     {
       "kind": "cta",
-      "label": "DIGITAL PRO",
-      "title": "Bütçen Harcanmıyorsa\nSorun Teklif Değil, **Eşik**."
+      "label": "KVKK Uyumlu, Veri Kaybı Yok",
+      "title": "Yasaya Uy, Veriyi Kaybetme — İkisi Birlikte Olur"
     }
   ],
-  "caption": "Bütçeni harcamayan reklam seti, bozuk bir kampanya değildir — çoğu zaman gözden kaçan 3 eşiğin kurbanıdır. 👇\n\nÇoğu kişi teklifi artırır ama asıl sorun kitle boyutunda veya frekans sınırındadır.\nBu carousel'de underdelivery'nin 4 kök nedenini ve doğru eşik değerlerini bulacaksın. 👆\n\n─────────────────────\n⚠️ Underdelivery nedir, %70 harcama eşiği\n🔍 4 kök neden sıralaması (kitle, teklif, frekans, zaman planı)\n🎯 Minimum kitle boyutu: 300K-1M aralığı\n💰 Bütçe/CPA oranı: minimum 10 kat kuralı\n🚫 En büyük hata: aynı anda çoklu değişiklik\n─────────────────────\n\nEn büyük hata: Kitle, teklif ve bütçeyi aynı gün değiştirmek öğrenme evresini sıfırlar. Tek değişken, 3-4 gün bekleme kuralına sadık kal.\n\nBu eşikleri bilen, bütçesini asla boşa harcamaz.\n\n💾 Kaydet — reklam seti teslim sorunu yaşadığında tekrar bak\n💬 Sence underdelivery'nin en sık nedeni hangisi? Yorumda söyle!\n\n#underdelivery #costcap #audiencesize\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Kullanıcı reklamını reddettiğinde pixel verin suskunlaşıyor sanıyorsun ama asıl kayıp kurulumdan kaynaklanıyor. KVKK/GDPR onayı, doğru CAPI kurulumu olmadan optimizasyonunu köreltir. 👇\n\nRıza onayı olmayan kullanıcı verisi yok sayılmaz, doğru şekilde telafi edilir.\nBu carousel'de nasıl yapılacağını adım adım anlatıyorum 👆\n\n─────────────────────\n🔒 Consent Mode, Pixel ve CAPI'yi ayrı yönetir\n⚠️ Onay oranına göre risk seviyesi değişir (%60+ / %30-60 / %30 altı)\n🧩 Hashleme + event_id ile yasal uyum ve veri bütünlüğü birlikte sağlanır\n🎯 Purchase/Lead event'leri her zaman CAPI ile yedeklenir\n🚨 En büyük hata: Pixel'i tamamen kapatmak\n─────────────────────\n\nEn büyük hata: Rızayı görmezden gelip Pixel'i toptan durdurmak. Bu, optimizasyon verisini sıfırlar ve algoritmayı kör bırakır.\n\nDoğru kurulum, hem yasaya uyar hem de reklam verimliliğini korur — ikisi birbirini dışlamaz.\n\n💾 Kaydet — Consent Mode kurulumuna başlamadan önce tekrar bak\n💬 Reklam hesabında Consent Mode kurulu mu, yoksa sadece Pixel mi çalışıyor? Yorumda söyle!\n\n#consentmode #capi #kvkkuyum\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi #instagramreklamlari"
 }

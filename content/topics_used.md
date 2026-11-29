@@ -95,6 +95,7 @@ Yeni bir carousel üretildiğinde, aşağıya yeni bir satır olarak eklenmelidi
 | 88 | Threads Reklamları — Meta Ekosisteminde Yeni Yerleşimde Erken Dönem Düşük CPM Fırsatı | 7 | Otomatik üretildi (2026-11-26) |
 | 89 | Kampanya Harcama Hız Analizi (Spend Velocity) — Anormal Harcama Artışını Pacing Üzerinden Erken Tespit Etme | 7 | Otomatik üretildi (2026-11-26) |
 | 90 | Reklam Seti Underdelivery (Düşük Teslim) Sorunu — Teklif, Kitle Boyutu ve Bütçe Eşiği Üçgeniyle Çözme | 7 | Otomatik üretildi (2026-11-28) |
+| 91 | Meta Pixel Consent Mode ve KVKK/GDPR Uyumlu İzleme — Rıza Onayı Sonrası Veri Kaybını CAPI ile Telafi Etme | 7 | Otomatik üretildi (2026-11-29) |
 
 ---
 
