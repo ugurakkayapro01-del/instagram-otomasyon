@@ -97,6 +97,7 @@ Yeni bir carousel üretildiğinde, aşağıya yeni bir satır olarak eklenmelidi
 | 90 | Reklam Seti Underdelivery (Düşük Teslim) Sorunu — Teklif, Kitle Boyutu ve Bütçe Eşiği Üçgeniyle Çözme | 7 | Otomatik üretildi (2026-11-28) |
 | 91 | Meta Pixel Consent Mode ve KVKK/GDPR Uyumlu İzleme — Rıza Onayı Sonrası Veri Kaybını CAPI ile Telafi Etme | 7 | Otomatik üretildi (2026-11-29) |
 | 92 | Instagram Keşfet (Explore) ve Reels Networkü Yerleşim Maliyeti — Organik Sinyal Reklam CPM'ini Nasıl Düşürür | 7 | Otomatik üretildi (2026-11-30) |
+| 93 | Meta Ads Bulk Kural ve Toplu Düzenleme (Bulk Edit) — Çoklu Kampanya Yönetiminde Hata Önleme Eşikleri | 7 | Otomatik üretildi (2026-12-01) |
 
 ---
 

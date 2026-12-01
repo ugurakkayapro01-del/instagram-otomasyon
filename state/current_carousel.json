@@ -1,65 +1,65 @@
 {
-  "topic": "Instagram Keşfet (Explore) ve Reels Networkü Yerleşim Maliyeti — Organik Sinyal Reklam CPM'ini Nasıl Düşürür",
+  "topic": "Meta Ads Bulk Kural ve Toplu Düzenleme (Bulk Edit) — Çoklu Kampanya Yönetiminde Hata Önleme Eşikleri",
   "is_new_topic": false,
   "new_backlog_candidates": [],
-  "special_kind": "comparison",
+  "special_kind": "risk",
   "slides": [
     {
       "kind": "hook",
-      "tag": "YERLEŞİM STRATEJİSİ",
-      "title": "Reels'te Reklamın\nNeden **Daha Ucuz**\nGösteriliyor?",
-      "subtitle": "Organik sinyal, reklam maliyetini nasıl düşürür — çoğu reklamveren bunu hiç fark etmiyor."
+      "tag": "KAMPANYA YÖNETİMİ · İLERİ SEVİYE",
+      "title": "Tek Tek Değil\nToplu Yönet.\n**Ama Doğru Eşiklerle**",
+      "subtitle": "50+ reklam setini tek tek düzenlemek zaman kaybı. Ama yanlış toplu değişiklik tüm hesabı sıfırlar."
     },
     {
       "kind": "light",
       "num_label": "İpucu 01 / 07",
-      "icon": "📡",
-      "title": "Organik Sinyal Ne Demek?",
-      "body": "Meta, bir yerleşimdeki kullanıcı davranışını (izleme süresi, kaydetme, paylaşım) reklam maliyetine yansıtır. Explore ve Reels networkü organik akışla beslendiği için algoritma orada 'ilgi çekici' içeriği daha ucuza dağıtır. Reklamın organik görünüme yakınlığı, CPM'i doğrudan etkiler.",
+      "icon": "🗂️",
+      "title": "Bulk Edit Nedir, Ne İşe Yarar?",
+      "body": "Ads Manager'da checkbox ile birden fazla kampanya/reklam seti/reklamı aynı anda seçip tek ekrandan düzenlersin.\nBütçe, teklif, zamanlama, isim gibi alanları toplu değiştirebilirsin.\n10+ aktif seti olan hesaplarda saatlerce süren işi dakikalara indirir.",
       "is_checklist": false,
-      "pill": "Native görünümlü kreatif = düşük CPM sinyali"
+      "pill": "Toplu düzenleme = hız, ama her alan aynı risk seviyesinde değil"
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "Sinyal 01",
-      "icon": "⚖️",
-      "title": "Feed'e Karşı Reels/Explore",
-      "inner_html": "<div class=\"cmp-row\"><div class=\"cmp-col\"><div class=\"flabel\">Feed Yerleşimi</div><div class=\"fval\">100%</div><div class=\"sval\">Referans CPM</div></div><div class=\"cmp-col best\"><div class=\"flabel\">Reels / Explore</div><div class=\"fval\">70-80%</div><div class=\"sval\">Organik sinyal avantajı</div></div></div>",
-      "pill": "Aynı bütçe, Reels'te %20-30 daha fazla gösterim"
+      "num_label": "Eşik 02 / 07",
+      "icon": "⚠️",
+      "title": "Hangi Toplu Değişiklik Ne Kadar Riskli?",
+      "inner_html": "<div class='risk-row'><div class='risk-dot'></div><div class='flabel'>Bütçe ±%20 değişimi</div><div class='thr-badge'>GÜVENLİ</div></div><div class='risk-row'><div class='risk-dot warn'></div><div class='flabel'>Kitle / Yerleşim değiştirme</div><div class='thr-badge warn'>ORTA RİSK</div></div><div class='risk-row'><div class='risk-dot danger'></div><div class='flabel'>5+ sette kreatif değiştirme</div><div class='thr-badge danger'>YÜKSEK RİSK</div></div>",
+      "pill": "Aynı anda değiştirdiğin set sayısı arttıkça risk katlanır"
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 02 / 07",
-      "icon": "⏱️",
-      "title": "İlk 3 Saniye Kararı Belirler",
-      "body": "Reels algoritması izleyicinin ilk 3 saniyede kaydırıp kaydırmadığını yakından izler. Bu pencerede izleyici kaybı %50'yi geçerse sistem içeriği 'düşük ilgi' olarak işaretler ve CPM yükselir. Hareketli açılış planı bu eşiğin altında kalmanı sağlar.",
-      "is_checklist": false,
-      "pill": "İlk 3 saniyede %50 altı drop-off hedefle"
+      "num_label": "Adım 03 / 07",
+      "icon": "📤",
+      "title": "CSV İle Toplu Düzenleme Süreci",
+      "body": "Ads Manager > Toplu Düzenle > 'Dışa Aktar' ile mevcut yapıyı CSV al\nExcel'de sadece değiştirmen gereken sütunu (bütçe, teklif) düzenle\nSatır/sütun yapısını bozma — ID sütunlarına dokunma\n'İçe Aktar' ile yükle, onaylamadan önce önizleme ekranını kontrol et",
+      "is_checklist": true,
+      "pill": "ID sütununu silersen yanlış sete uygulanma riski doğar"
     },
     {
       "kind": "light",
-      "num_label": "İpucu 03 / 07",
-      "icon": "🔖",
-      "title": "Kaydetme Oranı Gizli Bir Sinyal",
-      "body": "Kaydetme (save) oranı %1'in üzerinde olan kreatifler Explore networkünde öncelikli dağıtım alır. Meta bunu 'uzun vadeli değer' sinyali olarak okur. Beğeniden çok kaydetme, reklamın organik görünüme ne kadar yakın olduğunu gösterir.",
+      "num_label": "İpucu 04 / 07",
+      "icon": "📑",
+      "title": "Duplicate İle Hızlı A/B Test Kurulumu",
+      "body": "Mevcut performanslı bir reklam setini 'Çoğalt' (Duplicate) ile kopyala.\nSadece tek değişkeni değiştir — kreatif, hedef kitle veya yerleşim.\nYeni set öğrenme evresinden sıfır başlar, orijinal setin verisini miras almaz.",
       "is_checklist": false,
-      "pill": "%1 üzeri save rate = Explore'da öncelik"
+      "pill": "Çoğaltılan set ayrı bütçeyle başlar, orijinalin harcamasını bölmez"
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 04 / 07",
-      "icon": "🧩",
-      "title": "Yerleşimleri Ayrı Test Et",
-      "body": "Feed, Story, Reels ve Explore'u tek reklam setinde bırakmak maliyet farkını gizler. Placement breakdown raporunda her yerleşimi ayrı incele; CPM farkı %20'yi geçiyorsa düşük maliyetli yerleşime manuel ağırlık ver.",
+      "num_label": "Uyarı 05 / 07",
+      "icon": "🛑",
+      "title": "En Büyük Hata: Toplu Durdur-Başlat",
+      "body": "Hafta ortasında 10+ seti aynı anda duraklatıp sonra yeniden başlatmak, her birinin öğrenme evresini sıfırlar.\nBütçe harcama hızı (pacing) bozulur, Meta algoritması yeniden veri toplamaya başlar.\nDurdurman gerekiyorsa kademeli yap, hepsini aynı anda değil.",
       "is_checklist": false,
-      "pill": "Tek sette bırakma, ayrı raporla karşılaştır"
+      "pill": "Toplu durdurma acil durum için, rutin optimizasyon için değil"
     },
     {
       "kind": "cta",
-      "label": "KAPANIŞ",
-      "title": "Organik Gibi Görünen Reklam,\nHer Zaman **Daha Ucuza** Gider."
+      "label": "ŞİMDİ UYGULA",
+      "title": "Hız İster Kazan,\nAma **Eşiği Bilerek** Kazan"
     }
   ],
-  "caption": "Aynı bütçeyle bazı reklamlar Reels'te çok daha ucuza dönüyor. Sebebi gizli bir algoritma sinyali. 👇\n\nÇoğu reklamveren yerleşimleri tek sette bırakıyor ve bu farkı hiç görmüyor.\nBu carousel'de organik sinyalin CPM'i nasıl düşürdüğünü adım adım anlatıyorum. 👆\n\n─────────────────────\n📡 Organik sinyal mekanizması nasıl çalışır\n⚖️ Feed vs Reels/Explore CPM farkı\n⏱️ İlk 3 saniye kuralı neden kritik\n🔖 Kaydetme oranının gizli gücü\n🧩 Yerleşimleri neden ayrı test etmelisin\n─────────────────────\n\nEn büyük hata: Tüm yerleşimleri tek sette bırakıp CPM farkını hiç fark etmemek.\n\nDoğru yerleşim stratejisi, bütçeni harcamadan önce kazandırır.\n\n💾 Kaydet — kampanya kurarken yerleşim seçerken aç\n💬 Sen kampanyalarında yerleşimleri ayrı test ediyor musun? Yorumda söyle!\n\n#reelsads #cpmoptimizasyonu #placementstratejisi\n#metareklamlari #facebookads #dijitalpazarlama\n#eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Reklam hesabını yönetirken 'toplu düzenle' butonuna basmadan önce dur. Bu buton doğru kullanılırsa saatler kazandırır, yanlış kullanılırsa tüm hesabın öğrenme evresini sıfırlar. 👇\n\nÇoğu e-ticaret sahibi hangi değişikliğin güvenli, hangisinin riskli olduğunu bilmiyor.\nBu carousel'de 3 risk seviyesini ve CSV ile doğru toplu düzenleme adımlarını anlatıyorum 👆\n\n─────────────────────\n🗂️ Bulk Edit aracı nasıl çalışır\n⚠️ 3 risk seviyesi: bütçe, kitle, kreatif\n📤 CSV ile toplu düzenleme adımları\n📑 Duplicate ile hızlı A/B test kurulumu\n🛑 En büyük hata: toplu durdur-başlat\n─────────────────────\n\nEn büyük hata: Hafta ortasında 10+ seti aynı anda duraklatıp başlatmak. Bu, her setin öğrenme evresini resetler ve pacing'i bozar.\n\nToplu düzenleme zaman kazandırır — ama eşikleri bilmeden kullanırsan hesabı geriye götürür.\n\n💾 Kaydet — çoklu kampanya düzenlerken aç\n💬 Kaç reklam setini aynı anda yönetiyorsun? Yorumda söyle!\n\n#bulkedit #adsmanager #kampanyayonetimi\n#metareklamlari #facebookads #dijitalpazarlama\n#eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
