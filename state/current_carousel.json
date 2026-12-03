@@ -1,69 +1,65 @@
 {
-  "topic": "Reklam Seti Kopyalama (Duplicate) ile Ölçeklendirme — Yatay vs Dikey Scaling Stratejisi",
-  "is_new_topic": true,
-  "new_backlog_candidates": [
-    "Click-to-Messenger Reklamları — Chatbot Tabanlı Otomatik Yanıt Akışları ile Dönüşüm Optimizasyonu",
-    "RFM Segmentasyonu (Recency, Frequency, Monetary) ile Özel Kitle Önceliklendirme",
-    "Kampanya Sonlandırma (Sunset) Eşikleri — Düşen ROAS'ı Zamanında Durdurma Kararı"
-  ],
-  "special_kind": "comparison",
+  "topic": "Click-to-Messenger Reklamları — Chatbot Tabanlı Otomatik Yanıt Akışları ile Dönüşüm Optimizasyonu",
+  "is_new_topic": false,
+  "new_backlog_candidates": [],
+  "special_kind": "funnel",
   "slides": [
     {
       "kind": "hook",
-      "tag": "SCALING STRATEJİSİ",
-      "title": "Bütçeyi İki Katına\nÇıkardın,\n**Performans Yarıya Düştü**",
-      "subtitle": "Çoğu marka ölçeklendirmeyi yanlış yapıyor — sorun bütçe değil, yöntem."
+      "tag": "MESAJLAŞMA REKLAMCILIĞI",
+      "title": "Mesajın Geldi.\nCevap Vermedin.\n**Satış Gitti.**",
+      "subtitle": "Click-to-Messenger reklamları açılıyor ama yanıt yoksa hiçbir işe yaramıyor."
     },
     {
       "kind": "light",
-      "num_label": "Adım 01",
-      "icon": "📈",
-      "title": "Direkt Artış Neden Riskli?",
-      "body": "Mevcut bir reklam setinde bütçeyi %20'nin üzerinde artırmak, algoritmanın öğrenme evresini sıfırlar. Sistem yeniden veri toplamaya başlar, CPA geçici olarak fırlar. Çözüm: ek bütçeyi mevcut sete değil, kopyalanan yeni bir sete vermek.",
+      "num_label": "İpucu 01 / 07",
+      "icon": "💬",
+      "title": "CTM Reklamı Neden Daha Çok Tıklanır?",
+      "body": "Click-to-Messenger (CTM) reklamları, kullanıcıyı doğrudan Messenger veya Instagram DM'e yönlendirir. Normal link reklamlarına göre CTR %20-30 daha yüksek çıkar çünkü mesajlaşma, form doldurmaktan daha az efor gerektirir. Kullanıcı soru sorma özgürlüğü hissettiği için etkileşime daha kolay girer.",
       "is_checklist": false,
-      "pill": "Bütçe artışını her zaman ayrı bir sette dene"
+      "pill": "Mesajlaşma bariyeri, linke tıklamaktan daha düşüktür."
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "Yöntem Karşılaştırması",
-      "icon": "⚖️",
-      "title": "Dikey mi, Yatay mı?",
-      "inner_html": "<div class=\"cmp-row\"><div class=\"cmp-col\"><div class=\"slabel\">DİKEY SCALING</div><div class=\"sval\">Aynı Sete Bütçe Ekle</div><div class=\"tdesc\">Öğrenme evresi sıfırlanır. Hızlı ama kırılgan — %20 üstü artışta CPA anında yükselir.</div></div><div class=\"cmp-col best\"><div class=\"slabel\">YATAY SCALING</div><div class=\"sval\">Yeni Set Kopyala</div><div class=\"tdesc\">Farklı kitle veya yerleşimle paralel çalıştır. Risk düşük, kontrol ve veri bütünlüğü yüksek.</div></div></div>",
-      "pill": "Yatay scaling, dikeyden her zaman daha güvenli başlar"
+      "num_label": "Sinyal 02 / 07",
+      "icon": "📊",
+      "title": "Mesajlaşma Dönüşüm Hunisi",
+      "inner_html": "<div class=\"funnel\"><div class=\"fun-step s1f\"><span class=\"fval\">100%</span> Mesaj Başlatıldı</div><div class=\"fun-step s2f\"><span class=\"fval\">65%</span> İlk Yanıt Alındı (1 dk içinde)</div><div class=\"fun-step s3f\"><span class=\"fval\">30%</span> Nitelikli Lead (soru-cevap tamam)</div><div class=\"fun-step s4f\"><span class=\"fval\">12%</span> Dönüşüm (Satın Alma)</div></div>",
+      "pill": "Her kayıp adımda bot akışı yeniden gözden geçirilmeli."
     },
     {
       "kind": "dark",
-      "num_label": "Adım 02",
-      "icon": "🔁",
-      "title": "Doğru Kopyalama Sırası",
-      "body": "Orijinal seti durdurma, paralel çalıştır.\nKopyada bütçeyi orijinalin %50-70'i ile başlat.\nYeni kopyaya 3-5 gün öğrenme süresi tanı.\nOrijinal set performans kaybederse ancak o zaman kapat.",
-      "is_checklist": true,
-      "pill": "Sırayı bozarsan ikisi de öğrenme evresinde takılır"
+      "num_label": "Adım 03 / 07",
+      "icon": "⏱️",
+      "title": "1 Dakika Kuralı",
+      "body": "Mesaja ilk yanıt süresi 1 dakikayı geçtiğinde ilgi hızla düşer. Chatbot karşılama akışı kurulumunda ilk mesaj otomatik ve anında gitmeli: isim, ürün ilgisi ve bütçe aralığı gibi 2-3 nitelikleme sorusu sorulmalı. Bu, insan ekibin zaman kazanmasını sağlar.",
+      "is_checklist": false,
+      "pill": "Otomatik karşılama mesajı olmadan CTM reklamı yayınlama."
     },
     {
       "kind": "light",
-      "num_label": "Adım 03",
-      "icon": "💰",
-      "title": "Kopyalama Bütçe Oranı",
-      "body": "Yeni kopyalanan sete orijinal bütçenin %50'si ile başla. 3 gün sonra CPA stabilse %20-30 artır. Aynı anda ikiden fazla kopya açma — sinyal bölünür, hiçbiri öğrenme evresini tamamlayamaz.",
-      "is_checklist": false,
-      "pill": "Tek seferde tek kopya, kademeli artış"
+      "num_label": "İpucu 04 / 07",
+      "icon": "🤖",
+      "title": "Doğru Bot Akışı Nasıl Kurulur?",
+      "body": "Karşılama mesajı 5 saniye içinde gider\nQuick reply butonları kullanılır (serbest metin değil)\nEn fazla 3 nitelikleme sorusu sorulur\nFiyat/ürün bilgisi otomatik gönderilir\nSon adımda satın alma linki veya insan devralma seçeneği sunulur",
+      "is_checklist": true,
+      "pill": "Buton tabanlı akış, serbest metinden %40 daha hızlı tamamlanır."
     },
     {
       "kind": "dark",
-      "num_label": "Uyarı",
+      "num_label": "Uyarı 05 / 07",
       "icon": "⚠️",
-      "title": "En Büyük Hata",
-      "body": "Orijinal ve kopya seti aynı anda aynı kitleye gösterirsen bütçe kanibalizasyonu olur — ikisi birbirinin CPM'ini yükseltir, ikisi de kaybeder. Kopyada mutlaka farklı bir açı kullan: yeni yerleşim, yeni creative varyasyonu veya hariç tutma kitlesi ekle.",
+      "title": "Human Handoff Eşiği",
+      "body": "Bot art arda 2 soruyu cevaplayamazsa konuşma otomatik olarak insana devredilmeli. En büyük hata: botu sonsuza kadar konuşturmaya çalışmak. Kullanıcı 'anlaşılmadığını' hissettiği an mesajlaşmayı terk eder ve geri dönmez.",
       "is_checklist": false,
-      "pill": "Aynı kitleye iki set asla aynı anda gösterilmez"
+      "pill": "2 başarısız yanıttan sonra devralma otomatik tetiklenmeli."
     },
     {
       "kind": "cta",
-      "label": "ÖLÇEKLENDİRMEYİ DOĞRU YAP",
-      "title": "Bütçeyi Artırmadan Önce Kopyala, Sonra Büyüt"
+      "label": "Hazırsan",
+      "title": "Botun Konuşsun,\nSen Satışı Kapat."
     }
   ],
-  "caption": "Bütçeni iki katına çıkardın ama performans yarıya mı düştü? 👇\n\nÇoğu e-ticaret sahibi ölçeklendirmeyi \"bütçeyi artırmak\" sanıyor — oysa bu, öğrenme evresini sıfırlayıp CPA'nı fırlatan en yaygın hata.\nDoğru yöntem carousel'de. 👆\n\n─────────────────────\n📈 Direkt bütçe artışının öğrenme evresine etkisi\n⚖️ Dikey vs Yatay scaling karşılaştırması\n🔁 Doğru kopyalama sırası (4 adım)\n💰 Kopyalama bütçe oranı — %50 ile başla kuralı\n⚠️ Bütçe kanibalizasyonu — en büyük hata\n─────────────────────\n\nEn büyük hata: Orijinal ve kopya seti aynı kitleye aynı anda göstermek. İkisi birbirinin CPM'ini yükseltir, ikisi de kaybeder.\n\nÖlçeklendirme bir anlık karar değil, kademeli bir süreçtir. Doğru sırayla yaparsan bütçeni büyütürken performansını korursun.\n\n💾 Kaydet — bir sonraki bütçe artışından önce aç\n💬 Sen scaling yaparken bütçeyi mi artırıyorsun, seti mi kopyalıyorsun? Yorumda söyle!\n\n#adsetduplicate #scalingstrategy #learningphase\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Mesajın geldi, cevap vermedin, satış gitti. Click-to-Messenger reklamları açılma oranı yüksek ama doğru bot akışı yoksa hiçbir işe yaramıyor. 👇\n\nÇoğu marka CTM reklamına bütçe ayırıyor ama mesaj kutusunu kontrol etmiyor.\nDoğru akış nasıl kurulur, bu carousel'de. 👆\n\n─────────────────────\n💬 CTM reklamının CTR avantajı neden yüksek\n📊 Mesajlaşma dönüşüm hunisi (100%→65%→30%→12%)\n⏱️ 1 dakika yanıt kuralı\n🤖 Doğru bot akışı checklist'i\n⚠️ Human handoff eşiği\n─────────────────────\n\nEn büyük hata: Botu sonsuza kadar konuşturmaya çalışmak. Kullanıcı anlaşılmadığını hissettiği an gider, geri dönmez.\n\nMesajlaşma reklamcılığı, doğru akışla en ucuz dönüşüm kanallarından biri haline gelir.\n\n💾 Kaydet — CTM kampanyası kurarken bot akışını tasarlarken aç.\n💬 Mesajlaşma reklamı denediniz mi, yanıt süreniz kaç dakika? Yorumda söyle!\n\n#clicktomessenger #chatbotpazarlama #messengermarketing\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
