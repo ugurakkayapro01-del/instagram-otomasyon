@@ -1,65 +1,65 @@
 {
-  "topic": "RFM Segmentasyonu (Recency, Frequency, Monetary) ile Özel Kitle Önceliklendirme",
+  "topic": "Kampanya Sonlandırma (Sunset) Eşikleri — Düşen ROAS'ı Zamanında Durdurma Kararı",
   "is_new_topic": false,
   "new_backlog_candidates": [],
-  "special_kind": "tier",
+  "special_kind": "formula",
   "slides": [
     {
       "kind": "hook",
-      "tag": "MÜŞTERİ SEGMENTASYONU",
-      "title": "Tüm Müşterine\nAynı Reklamı mı\n**Gösteriyorsun?**",
-      "subtitle": "RFM skorlama ile en değerli %10'luk dilimi bul, bütçeni oraya yönlendir."
+      "tag": "KAMPANYA YÖNETİMİ · SUNSET STRATEJİSİ",
+      "title": "Çoğu Reklamcı\nKampanyayı\n**Ya Çok Erken\nYa Çok Geç** Durduruyor",
+      "subtitle": "Doğru sunset kararı duygu değil, sayı ister. İşte 5 somut eşik."
     },
     {
       "kind": "light",
       "num_label": "İpucu 01 / 07",
-      "icon": "📊",
-      "title": "RFM'in 3 Boyutu",
-      "body": "Recency: Son alışverişten bu yana geçen gün sayısı.\nFrequency: Belirli dönemde kaç kez alışveriş yaptığı.\nMonetary: Toplam harcama tutarı.\nHer boyuta 1-5 arası puan verilir, üçü birleşince gerçek müşteri değeri ortaya çıkar.",
-      "is_checklist": true,
-      "pill": "Üç boyut, tek skor: gerçek müşteri değeri"
+      "icon": "⏳",
+      "title": "Sunset Kararı Nedir?",
+      "body": "Sunset, düşen performans gösteren bir reklam setini veya kreatifi bilinçli olarak durdurma kararıdır. Çoğu kişi bunu 'içim rahat değil' dediği an verir — oysa bu bir veri kararı olmalı. Erken durdurursan öğrenme evresini sıfırlarsın, geç durdurursan bütçeni yakarsın.",
+      "is_checklist": false,
+      "pill": "Sunset duygu değil, eşik meselesidir."
+    },
+    {
+      "kind": "dark",
+      "num_label": "İpucu 02 / 07",
+      "icon": "📉",
+      "title": "Minimum Veri Eşiği Şart",
+      "body": "Harcama, hedef CPA'nın en az 2 katına ulaşmadan hiçbir sunset kararı verme. Hedef CPA 100 TL ise, en az 200 TL harcanmadan ROAS yorumu istatistiksel olarak anlamsızdır. Erken veri seni yanıltır.",
+      "is_checklist": false,
+      "pill": "2x Hedef CPA'dan önce karar verme."
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "Sinyal 02 / 07",
-      "icon": "🏆",
-      "title": "Segment Sıralaması",
-      "inner_html": "<div class=\"tier-row best\"><div class=\"tier-rank\">01</div><div class=\"tdesc\"><strong>Champions</strong> — R:4-5 F:4-5 M:4-5, lookalike kaynağı</div></div><div class=\"tier-row\"><div class=\"tier-rank\">02</div><div class=\"tdesc\"><strong>Loyal Customers</strong> — R:3-5 F:4-5 M:3-5, VIP kampanya</div></div><div class=\"tier-row\"><div class=\"tier-rank\">03</div><div class=\"tdesc\"><strong>At Risk</strong> — R:1-2 F:3-5 M:3-5, win-back reklamı</div></div><div class=\"tier-row\"><div class=\"tier-rank\">04</div><div class=\"tdesc\"><strong>Lost</strong> — R:1 F:1-2 M:1-2, düşük öncelik</div></div>",
-      "pill": "Champions segmenti en değerli %10-15'lik dilimdir"
-    },
-    {
-      "kind": "dark",
-      "num_label": "Adım 03 / 07",
-      "icon": "🎯",
-      "title": "Segmente Özel Kampanya",
-      "body": "Champions'ı Custom Audience yap, %1 Lookalike kaynağı olarak kullan.\nAt Risk segmentine son 90-180 gün penceresinde win-back reklamı göster, indirim kodu ekle.\nLost segmentine bütçe harcama, dönüşüm ihtimali düşük.\nHer segment farklı mesaj, farklı teklif ister.",
-      "is_checklist": false,
-      "pill": "Champions = lookalike kaynağı, At Risk = win-back"
+      "num_label": "İpucu 03 / 07",
+      "icon": "🧮",
+      "title": "Sunset Formülü",
+      "inner_html": "<div class=\"formula-box\">Harcama ≥ 2× Hedef CPA<br>VE<br>ROAS (3 gün ort.) &lt; Break-even ROAS<br><strong>→ Durdur</strong></div>",
+      "pill": "Formül sağlarsa, duygu değil veri karar versin."
     },
     {
       "kind": "light",
       "num_label": "İpucu 04 / 07",
-      "icon": "🧮",
-      "title": "Skorlama Nasıl Hesaplanır",
-      "body": "Müşteri listeni Recency, Frequency, Monetary'ye göre sırala.\nHer boyutu 5 eşit dilime böl (quintile), en iyi dilime 5, en kötüye 1 puan ver.\nÜç puanı yan yana yaz: örnek 455 = yakın zamanda, sık, yüksek harcama.\nExcel'de PERCENTILE veya CRM'nin hazır RFM modülüyle otomatik hesaplanabilir.",
-      "is_checklist": true,
-      "pill": "Quintile bölme: her boyut için 1-5 arası otomatik puan"
+      "icon": "📡",
+      "title": "CPM-CTR Saturasyon Sinyali",
+      "body": "CPM %30'dan fazla artarken CTR aynı anda %25'ten fazla düşüyorsa, kreatif doygunluğa ulaşmış demektir. Bu kombinasyon, ROAS henüz düşmeden bile erken sunset sinyali verir — frekans eşiğini beklemeden yakala.",
+      "is_checklist": false,
+      "pill": "CPM artışı + CTR düşüşü = erken uyarı."
     },
     {
       "kind": "dark",
-      "num_label": "Sinyal 05 / 07",
+      "num_label": "İpucu 05 / 07",
       "icon": "⚠️",
-      "title": "En Büyük Hata",
-      "body": "Tüm müşteri listesini tek bir Custom Audience'a atıp herkese aynı reklamı göstermek.\nChampions'ı normal kitleyle karıştırmak, lookalike kalitesini düşürür.\nAt Risk segmentini 180 günden sonra hedeflemek — bu noktada geri kazanma ihtimali ciddi düşer.\nSegmentasyon yapmadan harcanan bütçenin büyük kısmı düşük değerli müşterilere gider.",
+      "title": "En Büyük Hata: Çift Yönlü Acele",
+      "body": "İki tip hata var: 3-4 gün içinde sabırsızca durdurmak (öğrenme evresini bozar) veya zarar 2-3 haftaya yayılana kadar beklemek (bütçeyi tüketir). Doğru pencere: öğrenme evresi biter bitmez, yani 7. günden sonra formülü her gün kontrol et.",
       "is_checklist": false,
-      "pill": "Segmentsiz kitle = düşük kaliteli lookalike + boşa bütçe"
+      "pill": "7. günden önce durdurma, 10. günden sonra bekletme."
     },
     {
       "kind": "cta",
-      "label": "KAYDET & UYGULA",
-      "title": "Segmente Göre Reklam\nVer, Bütçeni Doğru\n**Yere Harca**"
+      "label": "Kaydet",
+      "title": "Sunset Kararını\nArtık **Sayılarla** Ver"
     }
   ],
-  "caption": "Her müşterine aynı reklamı gösteriyorsan, bütçenin büyük kısmını boşa harcıyorsun. 👇\n\nBazı müşteriler senin için çok değerli, bazıları hiç geri dönmeyecek — ama sen ikisine de aynı parayı harcıyorsun.\nRFM skorlama ile bunu ayırt etmenin ve bütçeni doğru segmente yönlendirmenin yolu bu carousel'de. 👆\n\n─────────────────────\n📊 RFM'in 3 boyutu: Recency, Frequency, Monetary\n🏆 Segment sıralaması: Champions'tan Lost'a kadar\n🎯 Her segmente özel kampanya stratejisi\n🧮 Skorlama nasıl hesaplanır (quintile yöntemi)\n⚠️ En büyük hata: tüm kitleyi tek torbaya koymak\n─────────────────────\n\nEn büyük hata: Champions segmentini normal müşteriyle karıştırıp lookalike kalitesini düşürmek. Bu, en değerli kitlenden gelen sinyali sulandırır.\n\nDoğru segmentasyon, aynı bütçeyle çok daha yüksek ROAS demek.\n\n💾 Kaydet — müşteri listeni segmentlere ayırırken aç\n💬 Hangi segmente en çok bütçe ayırıyorsun, Champions mı yoksa geniş kitle mi? Yorumda söyle!\n\n#rfmsegmentasyon #lookalikeaudience #customaudience\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Reklam setini durdurma kararını 'içim rahat değil' diyerek mi veriyorsun? 👇\n\nÇoğu reklamcı kampanyayı ya çok erken durdurur (öğrenme evresini sıfırlar) ya da çok geç durdurur (bütçeyi tüketir).\nDoğru sunset anını gösteren 5 somut eşik bu carousel'de 👆\n\n─────────────────────\n⏳ Sunset kararının ne olduğu ve neden duygu değil veri kararı olması gerektiği\n📉 Minimum veri eşiği — hedef CPA'nın 2 katı harcanmadan yorum yapma\n🧮 Sunset formülü — tek bakışta durdurma kriteri\n📡 CPM-CTR saturasyon sinyali — ROAS düşmeden önce erken uyarı\n⚠️ En büyük hata: çift yönlü acele (çok erken ya da çok geç durdurma)\n─────────────────────\n\nEn büyük hata: 3-4. günde paniklemek ya da 2-3 hafta zarar etmeye devam etmek. İkisi de bütçeni yakar.\n\nDoğru pencere 7-10 gün arası — formülü her gün kontrol et, kararı sayı versin.\n\n💾 Kaydet — kampanya raporunu incelerken tekrar bak\n💬 Sen bir reklam setini genelde kaçıncı günde durduruyorsun? Yorumda söyle!\n\n#sunsetcampaign #roasoptimizasyonu #metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi #instagramreklamlari"
 }

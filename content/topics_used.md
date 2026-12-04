@@ -101,6 +101,7 @@ Yeni bir carousel üretildiğinde, aşağıya yeni bir satır olarak eklenmelidi
 | 94 | Reklam Seti Kopyalama (Duplicate) ile Ölçeklendirme — Yatay vs Dikey Scaling Stratejisi | 7 | Otomatik üretildi (2026-12-03) |
 | 95 | Click-to-Messenger Reklamları — Chatbot Tabanlı Otomatik Yanıt Akışları ile Dönüşüm Optimizasyonu | 7 | Otomatik üretildi (2026-12-03) |
 | 96 | RFM Segmentasyonu (Recency, Frequency, Monetary) ile Özel Kitle Önceliklendirme | 7 | Otomatik üretildi (2026-12-04) |
+| 97 | Kampanya Sonlandırma (Sunset) Eşikleri — Düşen ROAS'ı Zamanında Durdurma Kararı | 7 | Otomatik üretildi (2026-12-04) |
 
 ---
 
