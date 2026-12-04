@@ -1,65 +1,65 @@
 {
-  "topic": "Click-to-Messenger Reklamları — Chatbot Tabanlı Otomatik Yanıt Akışları ile Dönüşüm Optimizasyonu",
+  "topic": "RFM Segmentasyonu (Recency, Frequency, Monetary) ile Özel Kitle Önceliklendirme",
   "is_new_topic": false,
   "new_backlog_candidates": [],
-  "special_kind": "funnel",
+  "special_kind": "tier",
   "slides": [
     {
       "kind": "hook",
-      "tag": "MESAJLAŞMA REKLAMCILIĞI",
-      "title": "Mesajın Geldi.\nCevap Vermedin.\n**Satış Gitti.**",
-      "subtitle": "Click-to-Messenger reklamları açılıyor ama yanıt yoksa hiçbir işe yaramıyor."
+      "tag": "MÜŞTERİ SEGMENTASYONU",
+      "title": "Tüm Müşterine\nAynı Reklamı mı\n**Gösteriyorsun?**",
+      "subtitle": "RFM skorlama ile en değerli %10'luk dilimi bul, bütçeni oraya yönlendir."
     },
     {
       "kind": "light",
       "num_label": "İpucu 01 / 07",
-      "icon": "💬",
-      "title": "CTM Reklamı Neden Daha Çok Tıklanır?",
-      "body": "Click-to-Messenger (CTM) reklamları, kullanıcıyı doğrudan Messenger veya Instagram DM'e yönlendirir. Normal link reklamlarına göre CTR %20-30 daha yüksek çıkar çünkü mesajlaşma, form doldurmaktan daha az efor gerektirir. Kullanıcı soru sorma özgürlüğü hissettiği için etkileşime daha kolay girer.",
-      "is_checklist": false,
-      "pill": "Mesajlaşma bariyeri, linke tıklamaktan daha düşüktür."
+      "icon": "📊",
+      "title": "RFM'in 3 Boyutu",
+      "body": "Recency: Son alışverişten bu yana geçen gün sayısı.\nFrequency: Belirli dönemde kaç kez alışveriş yaptığı.\nMonetary: Toplam harcama tutarı.\nHer boyuta 1-5 arası puan verilir, üçü birleşince gerçek müşteri değeri ortaya çıkar.",
+      "is_checklist": true,
+      "pill": "Üç boyut, tek skor: gerçek müşteri değeri"
     },
     {
       "kind": "special",
       "background": "dark",
       "num_label": "Sinyal 02 / 07",
-      "icon": "📊",
-      "title": "Mesajlaşma Dönüşüm Hunisi",
-      "inner_html": "<div class=\"funnel\"><div class=\"fun-step s1f\"><span class=\"fval\">100%</span> Mesaj Başlatıldı</div><div class=\"fun-step s2f\"><span class=\"fval\">65%</span> İlk Yanıt Alındı (1 dk içinde)</div><div class=\"fun-step s3f\"><span class=\"fval\">30%</span> Nitelikli Lead (soru-cevap tamam)</div><div class=\"fun-step s4f\"><span class=\"fval\">12%</span> Dönüşüm (Satın Alma)</div></div>",
-      "pill": "Her kayıp adımda bot akışı yeniden gözden geçirilmeli."
+      "icon": "🏆",
+      "title": "Segment Sıralaması",
+      "inner_html": "<div class=\"tier-row best\"><div class=\"tier-rank\">01</div><div class=\"tdesc\"><strong>Champions</strong> — R:4-5 F:4-5 M:4-5, lookalike kaynağı</div></div><div class=\"tier-row\"><div class=\"tier-rank\">02</div><div class=\"tdesc\"><strong>Loyal Customers</strong> — R:3-5 F:4-5 M:3-5, VIP kampanya</div></div><div class=\"tier-row\"><div class=\"tier-rank\">03</div><div class=\"tdesc\"><strong>At Risk</strong> — R:1-2 F:3-5 M:3-5, win-back reklamı</div></div><div class=\"tier-row\"><div class=\"tier-rank\">04</div><div class=\"tdesc\"><strong>Lost</strong> — R:1 F:1-2 M:1-2, düşük öncelik</div></div>",
+      "pill": "Champions segmenti en değerli %10-15'lik dilimdir"
     },
     {
       "kind": "dark",
       "num_label": "Adım 03 / 07",
-      "icon": "⏱️",
-      "title": "1 Dakika Kuralı",
-      "body": "Mesaja ilk yanıt süresi 1 dakikayı geçtiğinde ilgi hızla düşer. Chatbot karşılama akışı kurulumunda ilk mesaj otomatik ve anında gitmeli: isim, ürün ilgisi ve bütçe aralığı gibi 2-3 nitelikleme sorusu sorulmalı. Bu, insan ekibin zaman kazanmasını sağlar.",
+      "icon": "🎯",
+      "title": "Segmente Özel Kampanya",
+      "body": "Champions'ı Custom Audience yap, %1 Lookalike kaynağı olarak kullan.\nAt Risk segmentine son 90-180 gün penceresinde win-back reklamı göster, indirim kodu ekle.\nLost segmentine bütçe harcama, dönüşüm ihtimali düşük.\nHer segment farklı mesaj, farklı teklif ister.",
       "is_checklist": false,
-      "pill": "Otomatik karşılama mesajı olmadan CTM reklamı yayınlama."
+      "pill": "Champions = lookalike kaynağı, At Risk = win-back"
     },
     {
       "kind": "light",
       "num_label": "İpucu 04 / 07",
-      "icon": "🤖",
-      "title": "Doğru Bot Akışı Nasıl Kurulur?",
-      "body": "Karşılama mesajı 5 saniye içinde gider\nQuick reply butonları kullanılır (serbest metin değil)\nEn fazla 3 nitelikleme sorusu sorulur\nFiyat/ürün bilgisi otomatik gönderilir\nSon adımda satın alma linki veya insan devralma seçeneği sunulur",
+      "icon": "🧮",
+      "title": "Skorlama Nasıl Hesaplanır",
+      "body": "Müşteri listeni Recency, Frequency, Monetary'ye göre sırala.\nHer boyutu 5 eşit dilime böl (quintile), en iyi dilime 5, en kötüye 1 puan ver.\nÜç puanı yan yana yaz: örnek 455 = yakın zamanda, sık, yüksek harcama.\nExcel'de PERCENTILE veya CRM'nin hazır RFM modülüyle otomatik hesaplanabilir.",
       "is_checklist": true,
-      "pill": "Buton tabanlı akış, serbest metinden %40 daha hızlı tamamlanır."
+      "pill": "Quintile bölme: her boyut için 1-5 arası otomatik puan"
     },
     {
       "kind": "dark",
-      "num_label": "Uyarı 05 / 07",
+      "num_label": "Sinyal 05 / 07",
       "icon": "⚠️",
-      "title": "Human Handoff Eşiği",
-      "body": "Bot art arda 2 soruyu cevaplayamazsa konuşma otomatik olarak insana devredilmeli. En büyük hata: botu sonsuza kadar konuşturmaya çalışmak. Kullanıcı 'anlaşılmadığını' hissettiği an mesajlaşmayı terk eder ve geri dönmez.",
+      "title": "En Büyük Hata",
+      "body": "Tüm müşteri listesini tek bir Custom Audience'a atıp herkese aynı reklamı göstermek.\nChampions'ı normal kitleyle karıştırmak, lookalike kalitesini düşürür.\nAt Risk segmentini 180 günden sonra hedeflemek — bu noktada geri kazanma ihtimali ciddi düşer.\nSegmentasyon yapmadan harcanan bütçenin büyük kısmı düşük değerli müşterilere gider.",
       "is_checklist": false,
-      "pill": "2 başarısız yanıttan sonra devralma otomatik tetiklenmeli."
+      "pill": "Segmentsiz kitle = düşük kaliteli lookalike + boşa bütçe"
     },
     {
       "kind": "cta",
-      "label": "Hazırsan",
-      "title": "Botun Konuşsun,\nSen Satışı Kapat."
+      "label": "KAYDET & UYGULA",
+      "title": "Segmente Göre Reklam\nVer, Bütçeni Doğru\n**Yere Harca**"
     }
   ],
-  "caption": "Mesajın geldi, cevap vermedin, satış gitti. Click-to-Messenger reklamları açılma oranı yüksek ama doğru bot akışı yoksa hiçbir işe yaramıyor. 👇\n\nÇoğu marka CTM reklamına bütçe ayırıyor ama mesaj kutusunu kontrol etmiyor.\nDoğru akış nasıl kurulur, bu carousel'de. 👆\n\n─────────────────────\n💬 CTM reklamının CTR avantajı neden yüksek\n📊 Mesajlaşma dönüşüm hunisi (100%→65%→30%→12%)\n⏱️ 1 dakika yanıt kuralı\n🤖 Doğru bot akışı checklist'i\n⚠️ Human handoff eşiği\n─────────────────────\n\nEn büyük hata: Botu sonsuza kadar konuşturmaya çalışmak. Kullanıcı anlaşılmadığını hissettiği an gider, geri dönmez.\n\nMesajlaşma reklamcılığı, doğru akışla en ucuz dönüşüm kanallarından biri haline gelir.\n\n💾 Kaydet — CTM kampanyası kurarken bot akışını tasarlarken aç.\n💬 Mesajlaşma reklamı denediniz mi, yanıt süreniz kaç dakika? Yorumda söyle!\n\n#clicktomessenger #chatbotpazarlama #messengermarketing\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Her müşterine aynı reklamı gösteriyorsan, bütçenin büyük kısmını boşa harcıyorsun. 👇\n\nBazı müşteriler senin için çok değerli, bazıları hiç geri dönmeyecek — ama sen ikisine de aynı parayı harcıyorsun.\nRFM skorlama ile bunu ayırt etmenin ve bütçeni doğru segmente yönlendirmenin yolu bu carousel'de. 👆\n\n─────────────────────\n📊 RFM'in 3 boyutu: Recency, Frequency, Monetary\n🏆 Segment sıralaması: Champions'tan Lost'a kadar\n🎯 Her segmente özel kampanya stratejisi\n🧮 Skorlama nasıl hesaplanır (quintile yöntemi)\n⚠️ En büyük hata: tüm kitleyi tek torbaya koymak\n─────────────────────\n\nEn büyük hata: Champions segmentini normal müşteriyle karıştırıp lookalike kalitesini düşürmek. Bu, en değerli kitlenden gelen sinyali sulandırır.\n\nDoğru segmentasyon, aynı bütçeyle çok daha yüksek ROAS demek.\n\n💾 Kaydet — müşteri listeni segmentlere ayırırken aç\n💬 Hangi segmente en çok bütçe ayırıyorsun, Champions mı yoksa geniş kitle mi? Yorumda söyle!\n\n#rfmsegmentasyon #lookalikeaudience #customaudience\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
