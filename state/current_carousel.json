@@ -1,69 +1,65 @@
 {
-  "topic": "Modeled Conversions (Modellenmiş Dönüşümler) — Meta'nın Eksik Veriyi İstatistiksel Tahminle Doldurma Mekanizması",
-  "is_new_topic": true,
-  "new_backlog_candidates": [
-    "Meta Ads Naming Convention (İsimlendirme Taksonomisi) — Veri Analizi için Kampanya/Set/Reklam Yapılandırma Standardı",
-    "Cross-Platform Attribution Reconciliation — Meta Ads Manager ile GA4 Veri Tutarsızlığını Yönetme",
-    "Bundle/Paket Ürün Dinamik Reklamları — Çoklu Ürün Kombinasyonlu DPA Stratejisi"
-  ],
-  "special_kind": "stat",
+  "topic": "Meta Ads Naming Convention (İsimlendirme Taksonomisi) — Veri Analizi için Kampanya/Set/Reklam Yapılandırma Standardı",
+  "is_new_topic": false,
+  "new_backlog_candidates": [],
+  "special_kind": "formula",
   "slides": [
     {
       "kind": "hook",
-      "tag": "VERİ DOĞRULUĞU · ATTRİBUTION",
-      "title": "Gördüğün Dönüşümlerin\n**%30'u Hayal Olabilir**",
-      "subtitle": "Meta bazı dönüşümleri ölçmüyor, tahmin ediyor. Hangi rakama güvenebileceğini biliyor musun?"
+      "tag": "VERİ ANALİZİ",
+      "title": "Kampanya İsimlerin\n**Verini Öldürüyor**",
+      "subtitle": "Doğru taksonomi olmadan hangi reklam setinin işe yaradığını asla bilemezsin"
     },
     {
       "kind": "light",
       "num_label": "İpucu 01 / 07",
-      "icon": "📊",
-      "title": "Modeled Conversion Nedir?",
-      "body": "iOS14.5 sonrası bazı kullanıcı verisi kayboldu. Meta bu boşluğu, benzer kullanıcıların geçmiş davranışına bakarak istatistiksel tahminle dolduruyor. Buna 'modeled conversion' deniyor — gerçekten izlenmiş değil, hesaplanmış bir sayı.",
+      "icon": "📋",
+      "title": "Rastgele İsim = Kayıp Veri",
+      "body": "\"Kampanya 3\" veya \"Yeni Test\" gibi isimler 3 ay sonra anlamsızlaşır. Export ettiğin Excel'de hangi kreatifin, hangi kitleye, hangi teklif stratejisiyle gösterildiğini göremezsin. Sonuç: aynı hataları tekrar tekrar yaparsın.",
       "is_checklist": false,
-      "pill": "Her 'dönüşüm' rakamı birebir gerçek olmayabilir"
+      "pill": "İsim = veri etiketi, süs değil"
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "İpucu 02 / 07",
-      "icon": "🧮",
-      "title": "Raporunda Ne Kadarı Tahmin?",
-      "inner_html": "<div class=\"bignum\">%15-30</div><div class=\"bignumsub\">Tipik hesaplarda modellenmiş dönüşüm oranı bu aralıkta seyreder. Bu oran %30'u geçiyorsa pikselin eksik veri topladığı ve optimizasyon güvenilirliğinin düştüğü anlamına gelir.</div>",
-      "pill": "%30 eşiğini aştıysan pikselin eksik veri topluyor demektir"
+      "num_label": "Adım 01",
+      "icon": "🧩",
+      "title": "5 Segmentlik Standart Format",
+      "inner_html": "<div class=\"formula-box\">📁 [Platform]_[Hedef]_[Kitle]_[Format]_[Tarih]</div><div class=\"formula-box\">✅ Örnek: FB_Satis_LAL1_Video_1124</div>",
+      "pill": "Her kampanyada aynı sıra, aynı kısaltma"
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 03 / 07",
-      "icon": "🔍",
-      "title": "Oranı Nasıl Görürsün?",
-      "body": "Ads Manager'da sütunları özelleştir\nAttribution ayarlarından 'Observed vs Modeled' kırılımını aç\nHaftalık raporda bu oranı düzenli takip et\n%30 üstü görürsen CAPI kurulumunu kontrol et",
-      "is_checklist": true,
-      "pill": "Sütun özelleştirme olmadan bu oranı asla göremezsin"
+      "num_label": "İpucu 02 / 07",
+      "icon": "🎯",
+      "title": "Kitle Kodunu Standartlaştır",
+      "body": "Cold, Warm, RT (retargeting), LAL1-LAL5 gibi kısaltmalar kullan. Örneğin LAL1 = %1 lookalike, RT7 = son 7 gün sepet terk. Bu kodlar olmadan hangi kitlenin ROAS'ı yüksek, hiçbir raporlama aracı sana söyleyemez.",
+      "is_checklist": false,
+      "pill": "Kitle kodu olmadan segment analizi imkansız"
     },
     {
       "kind": "light",
-      "num_label": "İpucu 04 / 07",
-      "icon": "🛠️",
-      "title": "Oranı Düşürmenin Yolu",
-      "body": "Modelleme ihtiyacı eksik sinyalden doğar. Conversion API (CAPI) kurulumu, sunucu taraflı event gönderimiyle tarayıcı kısıtlamalarını aşar. event_id ile deduplication yaparsan Meta'nın gerçek veriye erişimi artar, modelleme payı azalır.",
+      "num_label": "İpucu 03 / 07",
+      "icon": "📅",
+      "title": "Tarih Kodu = Versiyon Takibi",
+      "body": "MMYY veya DDMMYY formatında tarih ekle. Aynı kampanyayı 3. kez optimize ediyorsan _v3 ekle. Böylece hangi versiyonun hangi tarihte hangi performansı verdiğini geriye dönük izleyebilirsin.",
       "is_checklist": false,
-      "pill": "CAPI kurulu değilse modelleme oranın hep yüksek kalır"
+      "pill": "Tarih yoksa versiyon karmaşası kaçınılmaz"
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 05 / 07",
+      "num_label": "En Büyük Hata",
       "icon": "⚠️",
-      "title": "En Büyük Hata",
-      "body": "Modellenmiş dönüşümlere güvenerek ROAS hesaplamak. Gerçek kâr marjını bu sayılara göre belirlersen, kâğıt üzerinde kârlı görünen kampanya gerçekte zarar ettiriyor olabilir. Her zaman 'observed' rakamları öncelikli referans al.",
+      "title": "Ekip İçinde Standart Yoksa Veri Çöp",
+      "body": "Bir kişi \"FB_Satis\" yazarken diğeri \"Facebook_Sales\" yazarsa, Excel'de filtreleme ve pivot table çalışmaz. Taksonomiyi bir doküman olarak yaz, ekibe paylaş, her yeni kampanyada aynı sırayı kullan.",
       "is_checklist": false,
-      "pill": "ROAS kararını sadece gözlemlenmiş veriyle ver"
+      "pill": "Taksonomi dokümanı olmadan tutarlılık imkansız"
     },
     {
       "kind": "cta",
-      "label": "KAYDET · UYGULA · PAYLAŞ",
-      "title": "Gerçek Veri, Gerçek Karar.\n**Tahminle Değil.**"
+      "label": "🔖 Kaydet   💬 Yorum Yap   👆 Takip Et",
+      "title": "**Doğru İsim**,\nDoğru Karar Demek"
     }
   ],
-  "caption": "Meta Ads Manager'da gördüğün 'dönüşüm' sayısının bir kısmı gerçek değil, tahmin. iOS14.5 sonrası eksik kalan veriyi Meta istatistiksel modelleme ile dolduruyor. 👇\n\nBu da demek oluyor ki bazı kampanyalar kağıt üzerinde olduğundan daha iyi görünebilir.\nGerçek ile tahmini ayırt edemezsen, bütçe kararların yanlış veriye dayanır 👆\n\n─────────────────────\n📊 Modeled conversion nedir, nasıl hesaplanır\n🧮 Raporunda tahmini oran %15-30 normal, %30 üstü tehlike\n🔍 Observed vs Modeled kırılımını Ads Manager'da nasıl görürsün\n🛠️ CAPI kurulumu ile modelleme oranını düşürme\n⚠️ ROAS hesabında en büyük hata\n─────────────────────\n\nEn büyük hata: Modellenmiş rakamlara güvenerek kâr marjı hesaplamak. Kağıt üzerinde kârlı görünen kampanya gerçekte zarar ettiriyor olabilir.\n\nGerçek veriyle karar ver, tahminle değil.\n\n💾 Kaydet — raporlama yaparken yanında bulundur\n💬 Sen hiç modellenmiş dönüşüm oranını kontrol ettin mi? Yorumda söyle!\n\n#modeledconversions #conversionapi #capi\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Kampanya isimlerini rastgele mi yazıyorsun? O zaman verinin yarısını çöpe atıyorsun demektir 👇\n\n3 ay sonra \"Kampanya 3\"ün ne olduğunu hatırlayamazsın. Hangi kreatif, hangi kitle, hangi format kullanıldı — hepsi kayboluyor.\nÇözüm basit bir isimlendirme sistemi 👆\n\n─────────────────────\n📋 Rastgele isim = kayıp veri\n🧩 5 segmentlik standart format (Platform_Hedef_Kitle_Format_Tarih)\n🎯 Kitle kodlarını standartlaştır (LAL1, RT7, Cold, Warm)\n📅 Tarih kodu ile versiyon takibi\n⚠️ Ekip içi standart olmazsa veri çöp olur\n─────────────────────\n\nEn büyük hata: Herkes kendi formatını kullanırsa Excel'de filtreleme çalışmaz, pivot table analizi imkansız hale gelir.\n\nBu sistemi bir kere kurup dokümante et, her kampanyada otomatik uygula — birkaç ay sonra hangi stratejinin gerçekten işe yaradığını net göreceksin.\n\n💾 Kaydet — yeni kampanya kurarken formatı kontrol etmek için aç\n💬 Sen kampanyalarını nasıl isimlendiriyorsun? Formatını yorumda paylaş!\n\n#namingconvention #metaadsmanager #kampanyayonetimi\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
