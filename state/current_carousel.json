@@ -1,65 +1,69 @@
 {
-  "topic": "Kampanya Sonlandırma (Sunset) Eşikleri — Düşen ROAS'ı Zamanında Durdurma Kararı",
-  "is_new_topic": false,
-  "new_backlog_candidates": [],
-  "special_kind": "formula",
+  "topic": "Modeled Conversions (Modellenmiş Dönüşümler) — Meta'nın Eksik Veriyi İstatistiksel Tahminle Doldurma Mekanizması",
+  "is_new_topic": true,
+  "new_backlog_candidates": [
+    "Meta Ads Naming Convention (İsimlendirme Taksonomisi) — Veri Analizi için Kampanya/Set/Reklam Yapılandırma Standardı",
+    "Cross-Platform Attribution Reconciliation — Meta Ads Manager ile GA4 Veri Tutarsızlığını Yönetme",
+    "Bundle/Paket Ürün Dinamik Reklamları — Çoklu Ürün Kombinasyonlu DPA Stratejisi"
+  ],
+  "special_kind": "stat",
   "slides": [
     {
       "kind": "hook",
-      "tag": "KAMPANYA YÖNETİMİ · SUNSET STRATEJİSİ",
-      "title": "Çoğu Reklamcı\nKampanyayı\n**Ya Çok Erken\nYa Çok Geç** Durduruyor",
-      "subtitle": "Doğru sunset kararı duygu değil, sayı ister. İşte 5 somut eşik."
+      "tag": "VERİ DOĞRULUĞU · ATTRİBUTION",
+      "title": "Gördüğün Dönüşümlerin\n**%30'u Hayal Olabilir**",
+      "subtitle": "Meta bazı dönüşümleri ölçmüyor, tahmin ediyor. Hangi rakama güvenebileceğini biliyor musun?"
     },
     {
       "kind": "light",
       "num_label": "İpucu 01 / 07",
-      "icon": "⏳",
-      "title": "Sunset Kararı Nedir?",
-      "body": "Sunset, düşen performans gösteren bir reklam setini veya kreatifi bilinçli olarak durdurma kararıdır. Çoğu kişi bunu 'içim rahat değil' dediği an verir — oysa bu bir veri kararı olmalı. Erken durdurursan öğrenme evresini sıfırlarsın, geç durdurursan bütçeni yakarsın.",
+      "icon": "📊",
+      "title": "Modeled Conversion Nedir?",
+      "body": "iOS14.5 sonrası bazı kullanıcı verisi kayboldu. Meta bu boşluğu, benzer kullanıcıların geçmiş davranışına bakarak istatistiksel tahminle dolduruyor. Buna 'modeled conversion' deniyor — gerçekten izlenmiş değil, hesaplanmış bir sayı.",
       "is_checklist": false,
-      "pill": "Sunset duygu değil, eşik meselesidir."
-    },
-    {
-      "kind": "dark",
-      "num_label": "İpucu 02 / 07",
-      "icon": "📉",
-      "title": "Minimum Veri Eşiği Şart",
-      "body": "Harcama, hedef CPA'nın en az 2 katına ulaşmadan hiçbir sunset kararı verme. Hedef CPA 100 TL ise, en az 200 TL harcanmadan ROAS yorumu istatistiksel olarak anlamsızdır. Erken veri seni yanıltır.",
-      "is_checklist": false,
-      "pill": "2x Hedef CPA'dan önce karar verme."
+      "pill": "Her 'dönüşüm' rakamı birebir gerçek olmayabilir"
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "İpucu 03 / 07",
+      "num_label": "İpucu 02 / 07",
       "icon": "🧮",
-      "title": "Sunset Formülü",
-      "inner_html": "<div class=\"formula-box\">Harcama ≥ 2× Hedef CPA<br>VE<br>ROAS (3 gün ort.) &lt; Break-even ROAS<br><strong>→ Durdur</strong></div>",
-      "pill": "Formül sağlarsa, duygu değil veri karar versin."
+      "title": "Raporunda Ne Kadarı Tahmin?",
+      "inner_html": "<div class=\"bignum\">%15-30</div><div class=\"bignumsub\">Tipik hesaplarda modellenmiş dönüşüm oranı bu aralıkta seyreder. Bu oran %30'u geçiyorsa pikselin eksik veri topladığı ve optimizasyon güvenilirliğinin düştüğü anlamına gelir.</div>",
+      "pill": "%30 eşiğini aştıysan pikselin eksik veri topluyor demektir"
+    },
+    {
+      "kind": "dark",
+      "num_label": "İpucu 03 / 07",
+      "icon": "🔍",
+      "title": "Oranı Nasıl Görürsün?",
+      "body": "Ads Manager'da sütunları özelleştir\nAttribution ayarlarından 'Observed vs Modeled' kırılımını aç\nHaftalık raporda bu oranı düzenli takip et\n%30 üstü görürsen CAPI kurulumunu kontrol et",
+      "is_checklist": true,
+      "pill": "Sütun özelleştirme olmadan bu oranı asla göremezsin"
     },
     {
       "kind": "light",
       "num_label": "İpucu 04 / 07",
-      "icon": "📡",
-      "title": "CPM-CTR Saturasyon Sinyali",
-      "body": "CPM %30'dan fazla artarken CTR aynı anda %25'ten fazla düşüyorsa, kreatif doygunluğa ulaşmış demektir. Bu kombinasyon, ROAS henüz düşmeden bile erken sunset sinyali verir — frekans eşiğini beklemeden yakala.",
+      "icon": "🛠️",
+      "title": "Oranı Düşürmenin Yolu",
+      "body": "Modelleme ihtiyacı eksik sinyalden doğar. Conversion API (CAPI) kurulumu, sunucu taraflı event gönderimiyle tarayıcı kısıtlamalarını aşar. event_id ile deduplication yaparsan Meta'nın gerçek veriye erişimi artar, modelleme payı azalır.",
       "is_checklist": false,
-      "pill": "CPM artışı + CTR düşüşü = erken uyarı."
+      "pill": "CAPI kurulu değilse modelleme oranın hep yüksek kalır"
     },
     {
       "kind": "dark",
       "num_label": "İpucu 05 / 07",
       "icon": "⚠️",
-      "title": "En Büyük Hata: Çift Yönlü Acele",
-      "body": "İki tip hata var: 3-4 gün içinde sabırsızca durdurmak (öğrenme evresini bozar) veya zarar 2-3 haftaya yayılana kadar beklemek (bütçeyi tüketir). Doğru pencere: öğrenme evresi biter bitmez, yani 7. günden sonra formülü her gün kontrol et.",
+      "title": "En Büyük Hata",
+      "body": "Modellenmiş dönüşümlere güvenerek ROAS hesaplamak. Gerçek kâr marjını bu sayılara göre belirlersen, kâğıt üzerinde kârlı görünen kampanya gerçekte zarar ettiriyor olabilir. Her zaman 'observed' rakamları öncelikli referans al.",
       "is_checklist": false,
-      "pill": "7. günden önce durdurma, 10. günden sonra bekletme."
+      "pill": "ROAS kararını sadece gözlemlenmiş veriyle ver"
     },
     {
       "kind": "cta",
-      "label": "Kaydet",
-      "title": "Sunset Kararını\nArtık **Sayılarla** Ver"
+      "label": "KAYDET · UYGULA · PAYLAŞ",
+      "title": "Gerçek Veri, Gerçek Karar.\n**Tahminle Değil.**"
     }
   ],
-  "caption": "Reklam setini durdurma kararını 'içim rahat değil' diyerek mi veriyorsun? 👇\n\nÇoğu reklamcı kampanyayı ya çok erken durdurur (öğrenme evresini sıfırlar) ya da çok geç durdurur (bütçeyi tüketir).\nDoğru sunset anını gösteren 5 somut eşik bu carousel'de 👆\n\n─────────────────────\n⏳ Sunset kararının ne olduğu ve neden duygu değil veri kararı olması gerektiği\n📉 Minimum veri eşiği — hedef CPA'nın 2 katı harcanmadan yorum yapma\n🧮 Sunset formülü — tek bakışta durdurma kriteri\n📡 CPM-CTR saturasyon sinyali — ROAS düşmeden önce erken uyarı\n⚠️ En büyük hata: çift yönlü acele (çok erken ya da çok geç durdurma)\n─────────────────────\n\nEn büyük hata: 3-4. günde paniklemek ya da 2-3 hafta zarar etmeye devam etmek. İkisi de bütçeni yakar.\n\nDoğru pencere 7-10 gün arası — formülü her gün kontrol et, kararı sayı versin.\n\n💾 Kaydet — kampanya raporunu incelerken tekrar bak\n💬 Sen bir reklam setini genelde kaçıncı günde durduruyorsun? Yorumda söyle!\n\n#sunsetcampaign #roasoptimizasyonu #metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi #instagramreklamlari"
+  "caption": "Meta Ads Manager'da gördüğün 'dönüşüm' sayısının bir kısmı gerçek değil, tahmin. iOS14.5 sonrası eksik kalan veriyi Meta istatistiksel modelleme ile dolduruyor. 👇\n\nBu da demek oluyor ki bazı kampanyalar kağıt üzerinde olduğundan daha iyi görünebilir.\nGerçek ile tahmini ayırt edemezsen, bütçe kararların yanlış veriye dayanır 👆\n\n─────────────────────\n📊 Modeled conversion nedir, nasıl hesaplanır\n🧮 Raporunda tahmini oran %15-30 normal, %30 üstü tehlike\n🔍 Observed vs Modeled kırılımını Ads Manager'da nasıl görürsün\n🛠️ CAPI kurulumu ile modelleme oranını düşürme\n⚠️ ROAS hesabında en büyük hata\n─────────────────────\n\nEn büyük hata: Modellenmiş rakamlara güvenerek kâr marjı hesaplamak. Kağıt üzerinde kârlı görünen kampanya gerçekte zarar ettiriyor olabilir.\n\nGerçek veriyle karar ver, tahminle değil.\n\n💾 Kaydet — raporlama yaparken yanında bulundur\n💬 Sen hiç modellenmiş dönüşüm oranını kontrol ettin mi? Yorumda söyle!\n\n#modeledconversions #conversionapi #capi\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
