@@ -104,6 +104,7 @@ Yeni bir carousel üretildiğinde, aşağıya yeni bir satır olarak eklenmelidi
 | 97 | Kampanya Sonlandırma (Sunset) Eşikleri — Düşen ROAS'ı Zamanında Durdurma Kararı | 7 | Otomatik üretildi (2026-12-04) |
 | 98 | Modeled Conversions (Modellenmiş Dönüşümler) — Meta'nın Eksik Veriyi İstatistiksel Tahminle Doldurma Mekanizması | 7 | Otomatik üretildi (2026-12-12) |
 | 99 | Meta Ads Naming Convention (İsimlendirme Taksonomisi) — Veri Analizi için Kampanya/Set/Reklam Yapılandırma Standardı | 7 | Otomatik üretildi (2026-12-12) |
+| 100 | Cross-Platform Attribution Reconciliation — Meta Ads Manager ile GA4 Veri Tutarsızlığını Yönetme | 7 | Otomatik üretildi (2026-12-19) |
 
 ---
 
