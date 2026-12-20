@@ -1,65 +1,65 @@
 {
-  "topic": "Cross-Platform Attribution Reconciliation — Meta Ads Manager ile GA4 Veri Tutarsızlığını Yönetme",
+  "topic": "Bundle/Paket Ürün Dinamik Reklamları — Çoklu Ürün Kombinasyonlu DPA Stratejisi",
   "is_new_topic": false,
   "new_backlog_candidates": [],
   "special_kind": "comparison",
   "slides": [
     {
       "kind": "hook",
-      "tag": "ATTRIBUTION • VERİ ANALİZİ",
-      "title": "Meta %50 Diyor,\nGA4 %20 Diyor.\n**Hangisi Doğru?**",
-      "subtitle": "İkisi de doğru — ama ikisi de tam değil. Attribution farkını anlamazsan bütçeni yanlış yere harcarsın."
+      "tag": "DPA STRATEJİSİ · İLERİ SEVİYE",
+      "title": "Tek Ürün Satmayı\nBırak.\n**Bundle Sat.**",
+      "subtitle": "Dinamik ürün reklamların neden AOV'ni büyütmüyor? Çünkü hâlâ tek ürün gösteriyor."
     },
     {
       "kind": "light",
-      "num_label": "Sinyal 01 / 07",
-      "icon": "🔍",
-      "title": "İki Platform, İki Farklı Pencere",
-      "body": "Meta varsayılan olarak 7 günlük tıklama + 1 günlük görüntüleme penceresini sayar. GA4 ise genelde son tıklama veya data-driven modelini kullanır, görüntülemeyi hiç saymaz. Aynı satış iki platformda farklı kampanyaya yazılır.",
+      "num_label": "İpucu 01 / 07",
+      "icon": "🧩",
+      "title": "Bundle DPA Ne Zaman İşe Yarar?",
+      "body": "Bundle DPA, katalogdaki birbirini tamamlayan ürünleri tek reklamda kombinasyon halinde gösterir. Tekli ürün değil, \"birlikte al\" mantığı satar.\nKoşul: Ürünler arasında gerçek kullanım ilişkisi olmalı (ör. telefon + kılıf), rastgele eşleştirme değil.\nFiyat avantajı şart: Bundle fiyatı, ayrı ayrı alımdan en az %15-20 ucuz görünmeli, yoksa dönüşüm olmaz.",
       "is_checklist": false,
-      "pill": "Önce Ads Manager > Attribution Settings'ten kendi pencereni kontrol et."
+      "pill": "Kural: Tamamlayıcı ürün + gerçek fiyat avantajı = bundle DPA'nın ön şartı"
+    },
+    {
+      "kind": "dark",
+      "num_label": "İpucu 02 / 07",
+      "icon": "📦",
+      "title": "Katalog Tarafında Kurulum",
+      "body": "Bundle grupları, katalogdaki custom_label_0 ile custom_label_4 arasındaki alanlara etiketlenir (ör. \"bundle_kahve_seti\").\nMeta bu etiketleri kullanarak bir product set oluşturur — reklam seti bu set üzerinden kurulur, tekil ürün feed'i değil.\nSet büyüklüğü kritik: 2-3 ürün ideal, 5 ürünü geçme. Fazla ürün dikkat dağıtır ve CTR'ı düşürür.",
+      "is_checklist": false,
+      "pill": "Sınır: Bundle başına maksimum 5 ürün, ideali 2-3"
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "Karşılaştırma",
+      "num_label": "İpucu 03 / 07",
       "icon": "⚖️",
-      "title": "Meta Ads Manager vs GA4",
-      "inner_html": "<div class=\"cmp-row\"><div class=\"cmp-col\"><div class=\"flabel\">META ADS MANAGER</div><div class=\"fval hl\">7 gün tık + 1 gün görüntüleme</div></div><div class=\"cmp-col\"><div class=\"flabel\">GA4</div><div class=\"fval\">Son tıklama / Data-driven</div></div></div><div class=\"cmp-row\"><div class=\"cmp-col\"><div class=\"flabel\">VIEW-THROUGH</div><div class=\"fval hl\">Sayılır</div></div><div class=\"cmp-col\"><div class=\"flabel\">VIEW-THROUGH</div><div class=\"fval danger\">Sayılmaz</div></div></div><div class=\"cmp-row\"><div class=\"cmp-col\"><div class=\"flabel\">ÇAPRAZ CİHAZ</div><div class=\"fval hl\">Login bazlı eşleştirir</div></div><div class=\"cmp-col\"><div class=\"flabel\">ÇAPRAZ CİHAZ</div><div class=\"fval danger\">Cookie bazlı, kopar</div></div></div>",
-      "pill": "Fark genelde %20-40 arası — bu bir hata değil, mekanizma farkı."
-    },
-    {
-      "kind": "dark",
-      "num_label": "Sinyal 02 / 07",
-      "icon": "👁️",
-      "title": "View-Through Conversion Tuzağı",
-      "body": "Kullanıcı reklamı gördü, tıklamadı ama 2 saat sonra siteye direkt girip satın aldı. Meta bunu View-Through Conversion olarak kendine yazar. GA4 bu veriyi hiç görmez çünkü tıklama yoktu. Tek bu fark ROAS'ı %15-25 şişirebilir.",
-      "is_checklist": false,
-      "pill": "Karar verirken sadece click-through ROAS'a bak, view-through'u ayrı değerlendir."
+      "title": "Tekli Ürün DPA vs Bundle DPA",
+      "inner_html": "<div class=\"cmp-row\"><div class=\"cmp-col\"><div class=\"slabel\">Tekli Ürün DPA</div><div class=\"sval\">Tek ürün gösterir</div><div class=\"sval\">AOV sabit kalır</div><div class=\"sval\">Yüksek frekansta hızla yorulur</div></div><div class=\"cmp-col best\"><div class=\"slabel\">Bundle DPA</div><div class=\"sval\">2-3 ürün kombinasyonu</div><div class=\"sval\">AOV %25-40 artar</div><div class=\"sval\">Yeni kreatif çeşitliliği sağlar</div></div></div>",
+      "pill": "Sonuç: Bundle DPA, retargeting'in son aşamasında AOV'yi büyütme aracıdır"
     },
     {
       "kind": "light",
-      "num_label": "Sinyal 03 / 07",
-      "icon": "🔗",
-      "title": "UTM Olmadan Karşılaştırma İmkansız",
-      "body": "utm_source={{site_source_name}} dinamik parametresini ekle\nutm_campaign={{campaign.name}} ile kampanya adını otomatik taşı\nutm_content={{ad.name}} ile reklam bazlı kırılım al\nHer yeni kampanyada URL şablonunu kontrol et",
-      "is_checklist": true,
-      "pill": "Dinamik parametreler Ads Manager'da tek seferlik kurulur, bir daha uğraşmazsın."
+      "num_label": "İpucu 04 / 07",
+      "icon": "📊",
+      "title": "Hangi Ürünler Bundle Olmalı?",
+      "body": "Bundle'ı tahmin ile değil, satış verisiyle kur. Sipariş geçmişinde \"birlikte satın alınan\" ürün çiftlerini çıkar — en az 30 ortak siparişlik veri olmadan bundle oluşturma.\nE-ticaret panelinden (Shopify/WooCommerce) \"sık birlikte alınanlar\" raporunu çek, ilk 3-5 çifti bundle adayı yap.\nMinimum veri eşiği olmadan kurulan bundle'lar genelde düşük CTR ile sonuçlanır çünkü ürünler arasında gerçek bir bağ yoktur.",
+      "is_checklist": false,
+      "pill": "Eşik: Bundle kurmadan önce en az 30 ortak sipariş verisi şart"
     },
     {
       "kind": "dark",
-      "num_label": "Sinyal 04 / 07",
-      "icon": "🧭",
-      "title": "Hangi Sayıya Güveneceksin?",
-      "body": "Tek platforma güvenme. Meta'yı 'potansiyel etki üst sınırı', GA4'ü 'kesinleşmiş alt sınır' olarak oku. Gerçek etkiyi öğrenmek istiyorsan Meta Conversion Lift testi kullan — kontrol grubuyla çalışır, tahmine değil deneye dayanır.",
+      "num_label": "İpucu 05 / 07",
+      "icon": "⚙️",
+      "title": "Pixel Tarafında Çoklu Ürün Takibi",
+      "body": "Bundle satışını doğru ölçmek için Purchase event'inde content_ids alanı array olarak gönderilmeli — tek ID değil, sepetteki tüm ürün ID'leri.\ncontent_type \"product_group\" olarak ayarlanmazsa Meta bundle'ı tek ürün sanır ve optimizasyon bozulur.\nEn büyük hata: Satış verisi analiz etmeden, rastgele ürünleri bir araya getirip bundle ilan etmek. Bu CTR'ı düşürür ve bütçeyi yakar.",
       "is_checklist": false,
-      "pill": "En büyük hata: Tek platformun rakamıyla bütçe kesme kararı almak."
+      "pill": "Kritik ayar: content_ids array + content_type: product_group"
     },
     {
       "kind": "cta",
-      "label": "Son Söz",
-      "title": "Veri Çakışması Normal.\nKör Karar Vermek Değil."
+      "label": "KAPANIŞ",
+      "title": "Doğru Bundle, Yanlış\nTekli Reklamdan Daha\n**Çok Satar.**"
     }
   ],
-  "caption": "Meta raporunda ROAS 4, GA4'te 2.5. Hangisine inanacaksın? 👇\n\nİkisi de yalan söylemiyor — sadece farklı pencereden ölçüyorlar. Bu farkı anlamadan bütçe kesersen, aslında iyi çalışan bir kampanyayı kapatabilirsin.\nÇözüm carousel'de 👆\n\n─────────────────────\n🔍 Meta 7 gün tık + 1 gün görüntüleme sayar, GA4 saymaz\n⚖️ İki platformun ölçüm mantığı yan yana karşılaştırması\n👁️ View-through conversion ROAS'ı nasıl şişirir\n🔗 UTM parametreleri olmadan GA4 veriyi yanlış sınıflandırır\n🧭 Gerçek etkiyi öğrenmenin tek yolu: Conversion Lift testi\n─────────────────────\n\nEn büyük hata: Tek bir platformun rakamına bakıp kampanyayı kapatmak ya da bütçeyi ikiye katlamak.\n\nİki veri kaynağını birlikte okumayı öğrenirsen, hangi kampanyanın gerçekten çalıştığını çok daha net görürsün.\n\n💾 Kaydet — raporlama günü açıp Meta ile GA4 rakamlarını karşılaştırırken bak\n💬 Sen hangi platforma daha çok güveniyorsun, Meta mı GA4 mü? Yorumda söyle!\n\n#attributionwindow #ga4 #conversionlift\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Tek ürün DPA'ların aynı 3-4 ürünü gösterip duruyor, sen de AOV'nin neden yerinde saydığını merak ediyorsun. 👇\n\nÇözüm tek ürün göstermeyi bırakıp, tamamlayıcı ürünleri \"bundle\" halinde sunmakta.\nBu carousel'de doğru bundle DPA kurulumunu adım adım anlatıyorum. 👆\n\n─────────────────────\n🧩 Bundle DPA ne zaman işe yarar — fiyat avantajı şartı\n📦 Katalog tarafında custom_label ile product set kurulumu\n⚖️ Tekli ürün DPA vs Bundle DPA karşılaştırması\n📊 Doğru bundle için minimum 30 ortak sipariş verisi eşiği\n⚙️ Pixel'de content_ids array ve content_type ayarı\n─────────────────────\n\nEn büyük hata: Satış verisine bakmadan rastgele ürünleri bundle ilan etmek. Bu CTR'ı düşürür, bütçeyi yakar.\n\nDoğru kurulan bundle DPA, retargeting'in son aşamasında sepet değerini büyüten en güçlü araçlardan biri.\n\n💾 Kaydet — katalog yapılandırmasına geçmeden önce tekrar bak\n💬 Sen hiç bundle/paket reklamı denedin mi? Sonucu neydi, yorumda yaz!\n\n#dpa #bundleads #crosssell\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
