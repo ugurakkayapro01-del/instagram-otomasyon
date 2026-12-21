@@ -106,6 +106,7 @@ Yeni bir carousel üretildiğinde, aşağıya yeni bir satır olarak eklenmelidi
 | 99 | Meta Ads Naming Convention (İsimlendirme Taksonomisi) — Veri Analizi için Kampanya/Set/Reklam Yapılandırma Standardı | 7 | Otomatik üretildi (2026-12-12) |
 | 100 | Cross-Platform Attribution Reconciliation — Meta Ads Manager ile GA4 Veri Tutarsızlığını Yönetme | 7 | Otomatik üretildi (2026-12-19) |
 | 101 | Bundle/Paket Ürün Dinamik Reklamları — Çoklu Ürün Kombinasyonlu DPA Stratejisi | 7 | Otomatik üretildi (2026-12-20) |
+| 102 | Advantage+ Creative (Standart Geliştirmeler) — Hangi Otomatik Kreatif Müdahalelerini Kapatmalısın | 7 | Otomatik üretildi (2026-12-21) |
 
 ---
 

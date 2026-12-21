@@ -1,65 +1,69 @@
 {
-  "topic": "Bundle/Paket Ürün Dinamik Reklamları — Çoklu Ürün Kombinasyonlu DPA Stratejisi",
-  "is_new_topic": false,
-  "new_backlog_candidates": [],
+  "topic": "Advantage+ Creative (Standart Geliştirmeler) — Hangi Otomatik Kreatif Müdahalelerini Kapatmalısın",
+  "is_new_topic": true,
+  "new_backlog_candidates": [
+    "Business Portfolio Partner Erişim Seviyeleri — Ajans-Marka Hesap Paylaşımında Yetki Sınırlandırma ve Güvenlik Protokolü",
+    "Comment-to-DM (Yorum Tetikleyici) Instagram Reklamları — Otomatik Mesaj Akışı ile Etkileşimi Satışa Çevirme",
+    "Meta Ads Hesap Harcama Limiti Aşımı (Overspend) Koruması — Billing Threshold ve Ödeme Döngüsü Yönetimi"
+  ],
   "special_kind": "comparison",
   "slides": [
     {
       "kind": "hook",
-      "tag": "DPA STRATEJİSİ · İLERİ SEVİYE",
-      "title": "Tek Ürün Satmayı\nBırak.\n**Bundle Sat.**",
-      "subtitle": "Dinamik ürün reklamların neden AOV'ni büyütmüyor? Çünkü hâlâ tek ürün gösteriyor."
+      "tag": "KREATİF OTOMASYONU",
+      "title": "Reklamını Meta\nSenden Habersiz\n**Değiştiriyor**",
+      "subtitle": "Advantage+ Creative otomatik olarak görselini kırpıyor, müzik ekliyor, metnini değiştiriyor. Hangi müdahaleler satışı artırır, hangisi markanı bozar?"
     },
     {
       "kind": "light",
-      "num_label": "İpucu 01 / 07",
-      "icon": "🧩",
-      "title": "Bundle DPA Ne Zaman İşe Yarar?",
-      "body": "Bundle DPA, katalogdaki birbirini tamamlayan ürünleri tek reklamda kombinasyon halinde gösterir. Tekli ürün değil, \"birlikte al\" mantığı satar.\nKoşul: Ürünler arasında gerçek kullanım ilişkisi olmalı (ör. telefon + kılıf), rastgele eşleştirme değil.\nFiyat avantajı şart: Bundle fiyatı, ayrı ayrı alımdan en az %15-20 ucuz görünmeli, yoksa dönüşüm olmaz.",
+      "num_label": "İpucu 01/07",
+      "icon": "🎨",
+      "title": "Standart Geliştirmeler Nedir?",
+      "body": "Advantage+ Creative, yüklediğin tek bir reklamı otomatik olarak 10'dan fazla varyasyona dönüştürür: kırpma, parlaklık/kontrast düzeltme, müzik ekleme, metin şablonu, arka plan genişletme (generative expand). Her yerleşim için farklı versiyon üretir — sen görmeden yayınlanır.",
       "is_checklist": false,
-      "pill": "Kural: Tamamlayıcı ürün + gerçek fiyat avantajı = bundle DPA'nın ön şartı"
-    },
-    {
-      "kind": "dark",
-      "num_label": "İpucu 02 / 07",
-      "icon": "📦",
-      "title": "Katalog Tarafında Kurulum",
-      "body": "Bundle grupları, katalogdaki custom_label_0 ile custom_label_4 arasındaki alanlara etiketlenir (ör. \"bundle_kahve_seti\").\nMeta bu etiketleri kullanarak bir product set oluşturur — reklam seti bu set üzerinden kurulur, tekil ürün feed'i değil.\nSet büyüklüğü kritik: 2-3 ürün ideal, 5 ürünü geçme. Fazla ürün dikkat dağıtır ve CTR'ı düşürür.",
-      "is_checklist": false,
-      "pill": "Sınır: Bundle başına maksimum 5 ürün, ideali 2-3"
+      "pill": "Tek kreatif, yerleşim başına otomatik varyasyon üretir"
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "İpucu 03 / 07",
-      "icon": "⚖️",
-      "title": "Tekli Ürün DPA vs Bundle DPA",
-      "inner_html": "<div class=\"cmp-row\"><div class=\"cmp-col\"><div class=\"slabel\">Tekli Ürün DPA</div><div class=\"sval\">Tek ürün gösterir</div><div class=\"sval\">AOV sabit kalır</div><div class=\"sval\">Yüksek frekansta hızla yorulur</div></div><div class=\"cmp-col best\"><div class=\"slabel\">Bundle DPA</div><div class=\"sval\">2-3 ürün kombinasyonu</div><div class=\"sval\">AOV %25-40 artar</div><div class=\"sval\">Yeni kreatif çeşitliliği sağlar</div></div></div>",
-      "pill": "Sonuç: Bundle DPA, retargeting'in son aşamasında AOV'yi büyütme aracıdır"
-    },
-    {
-      "kind": "light",
-      "num_label": "İpucu 04 / 07",
-      "icon": "📊",
-      "title": "Hangi Ürünler Bundle Olmalı?",
-      "body": "Bundle'ı tahmin ile değil, satış verisiyle kur. Sipariş geçmişinde \"birlikte satın alınan\" ürün çiftlerini çıkar — en az 30 ortak siparişlik veri olmadan bundle oluşturma.\nE-ticaret panelinden (Shopify/WooCommerce) \"sık birlikte alınanlar\" raporunu çek, ilk 3-5 çifti bundle adayı yap.\nMinimum veri eşiği olmadan kurulan bundle'lar genelde düşük CTR ile sonuçlanır çünkü ürünler arasında gerçek bir bağ yoktur.",
-      "is_checklist": false,
-      "pill": "Eşik: Bundle kurmadan önce en az 30 ortak sipariş verisi şart"
+      "num_label": "İpucu 02/07",
+      "icon": "⚙️",
+      "title": "Hangisini Kapat, Hangisini Aç?",
+      "inner_html": "<div class=\"cmp-row\"><div class=\"cmp-col best\"><div class=\"flabel\">AÇIK BIRAK</div><div class=\"fval\">Görsel Geliştirme</div><div class=\"tdesc\">Parlaklık/kontrast düzeltmesi CTR'ı yükseltir</div></div><div class=\"cmp-col danger\"><div class=\"flabel\">KAPAT</div><div class=\"fval\">Metin Şablonları</div><div class=\"tdesc\">Marka fontunu bozar, güven kaybettirir</div></div></div><div class=\"cmp-row\"><div class=\"cmp-col best\"><div class=\"flabel\">AÇIK BIRAK</div><div class=\"fval\">Akıllı Kırpma</div><div class=\"tdesc\">Yerleşime göre ürünü kadrajda tutar</div></div><div class=\"cmp-col danger\"><div class=\"flabel\">KAPAT</div><div class=\"fval\">Generative Expand</div><div class=\"tdesc\">Logo ve ürün kenarlarını çarpıtabilir</div></div></div>",
+      "pill": "3 geliştirme aç, 2 geliştirme kapat kuralı"
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 05 / 07",
-      "icon": "⚙️",
-      "title": "Pixel Tarafında Çoklu Ürün Takibi",
-      "body": "Bundle satışını doğru ölçmek için Purchase event'inde content_ids alanı array olarak gönderilmeli — tek ID değil, sepetteki tüm ürün ID'leri.\ncontent_type \"product_group\" olarak ayarlanmazsa Meta bundle'ı tek ürün sanır ve optimizasyon bozulur.\nEn büyük hata: Satış verisi analiz etmeden, rastgele ürünleri bir araya getirip bundle ilan etmek. Bu CTR'ı düşürür ve bütçeyi yakar.",
+      "num_label": "İpucu 03/07",
+      "icon": "🖼️",
+      "title": "Generative Expand Riski",
+      "body": "Arka plan genişletme, dar kreatifleri dikey/yatay formatlara yapay zekayla uzatır. Metin veya logo kenara yakınsa, Meta bu alanı 'tahmin ederek' doldurur ve çoğu zaman bozuk bir görüntü çıkar. Sadece ürün fotoğrafı ağırlıklı, metinsiz kreatiflerde güvenlidir.",
       "is_checklist": false,
-      "pill": "Kritik ayar: content_ids array + content_type: product_group"
+      "pill": "Metin içeren kreatiflerde generative expand'i kapat"
+    },
+    {
+      "kind": "light",
+      "num_label": "İpucu 04/07",
+      "icon": "📝",
+      "title": "Müzik ve Metin Katmanları",
+      "body": "Ürün videolarında otomatik müzik kapalı tutulmalı, ses markası bozuluyor.\nMetin şablonu sadece Stories/Reels'te test edilmeli, Feed'de kapalı kalmalı.\nCTA buton metni her zaman manuel kontrol edilmeli, Meta'nın önerdiği varyant onaysız yayınlanmamalı.",
+      "is_checklist": true,
+      "pill": "Her geliştirmeyi ayrı ayrı test et, toplu açma"
+    },
+    {
+      "kind": "dark",
+      "num_label": "İpucu 05/07",
+      "icon": "📊",
+      "title": "A/B ile Ölçmeden Karar Verme",
+      "body": "Advantage+ Creative'i kapalı ve açık iki reklam setiyle paralel test et. Minimum 3.000 gösterim eşiğine ulaştıktan sonra CTR ve CPA farkını kıyasla. Fark %5'in altındaysa kapalı tut — performans kaybı olmaz ama kreatif kontrolünü geri alırsın.",
+      "is_checklist": false,
+      "pill": "Fark %5'in altındaysa kapalı tut, kontrolü geri al"
     },
     {
       "kind": "cta",
-      "label": "KAPANIŞ",
-      "title": "Doğru Bundle, Yanlış\nTekli Reklamdan Daha\n**Çok Satar.**"
+      "label": "KREATİF KONTROLÜ",
+      "title": "Kreatifinin Kontrolünü Sen Al, Meta'ya Bırakma"
     }
   ],
-  "caption": "Tek ürün DPA'ların aynı 3-4 ürünü gösterip duruyor, sen de AOV'nin neden yerinde saydığını merak ediyorsun. 👇\n\nÇözüm tek ürün göstermeyi bırakıp, tamamlayıcı ürünleri \"bundle\" halinde sunmakta.\nBu carousel'de doğru bundle DPA kurulumunu adım adım anlatıyorum. 👆\n\n─────────────────────\n🧩 Bundle DPA ne zaman işe yarar — fiyat avantajı şartı\n📦 Katalog tarafında custom_label ile product set kurulumu\n⚖️ Tekli ürün DPA vs Bundle DPA karşılaştırması\n📊 Doğru bundle için minimum 30 ortak sipariş verisi eşiği\n⚙️ Pixel'de content_ids array ve content_type ayarı\n─────────────────────\n\nEn büyük hata: Satış verisine bakmadan rastgele ürünleri bundle ilan etmek. Bu CTR'ı düşürür, bütçeyi yakar.\n\nDoğru kurulan bundle DPA, retargeting'in son aşamasında sepet değerini büyüten en güçlü araçlardan biri.\n\n💾 Kaydet — katalog yapılandırmasına geçmeden önce tekrar bak\n💬 Sen hiç bundle/paket reklamı denedin mi? Sonucu neydi, yorumda yaz!\n\n#dpa #bundleads #crosssell\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Meta reklamını senden habersiz değiştiriyor olabilir. Advantage+ Creative açıksa, yüklediğin görsel otomatik olarak kırpılıyor, müzik ekleniyor, metin değiştiriliyor — ve sen bunu görmeden yayınlanıyor. 👇\n\nBazı geliştirmeler satışı artırır, bazıları marka kimliğini bozar.\nHangisini açık bırakman, hangisini kapatman gerektiği bu carousel'de. 👆\n\n─────────────────────\n🎨 Standart geliştirmeler ne yapıyor (kırpma, müzik, metin, expand)\n⚙️ Açık bırak vs kapat karşılaştırması\n🖼️ Generative expand ne zaman riskli\n📝 Müzik/metin katmanı checklist'i\n📊 A/B testle doğru karar verme eşiği (%5 kuralı)\n─────────────────────\n\nEn büyük hata: Tüm geliştirmeleri varsayılan açık bırakıp hiç test etmemek. Bu, markanı Meta'nın algoritmik tahminine teslim etmek demek.\n\nKreatifin senin elinde kalsın — otomasyon yardımcı olsun, karar vermesin.\n\n💾 Kaydet — yeni kampanya kurarken kreatif ayarlarına geçmeden önce aç\n💬 Sen Advantage+ Creative'i açık mı tutuyorsun, kapalı mı? Yorumda söyle!\n\n#advantageplus #creativetesting #metaadsoptimizasyon\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
