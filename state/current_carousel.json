@@ -1,69 +1,65 @@
 {
-  "topic": "Advantage+ Creative (Standart Geliştirmeler) — Hangi Otomatik Kreatif Müdahalelerini Kapatmalısın",
-  "is_new_topic": true,
-  "new_backlog_candidates": [
-    "Business Portfolio Partner Erişim Seviyeleri — Ajans-Marka Hesap Paylaşımında Yetki Sınırlandırma ve Güvenlik Protokolü",
-    "Comment-to-DM (Yorum Tetikleyici) Instagram Reklamları — Otomatik Mesaj Akışı ile Etkileşimi Satışa Çevirme",
-    "Meta Ads Hesap Harcama Limiti Aşımı (Overspend) Koruması — Billing Threshold ve Ödeme Döngüsü Yönetimi"
-  ],
-  "special_kind": "comparison",
+  "topic": "Business Portfolio Partner Erişim Seviyeleri — Ajans-Marka Hesap Paylaşımında Yetki Sınırlandırma ve Güvenlik Protokolü",
+  "is_new_topic": false,
+  "new_backlog_candidates": [],
+  "special_kind": "tier",
   "slides": [
     {
       "kind": "hook",
-      "tag": "KREATİF OTOMASYONU",
-      "title": "Reklamını Meta\nSenden Habersiz\n**Değiştiriyor**",
-      "subtitle": "Advantage+ Creative otomatik olarak görselini kırpıyor, müzik ekliyor, metnini değiştiriyor. Hangi müdahaleler satışı artırır, hangisi markanı bozar?"
+      "tag": "BUSINESS MANAGER GÜVENLİĞİ",
+      "title": "Ajansına Hesabını\nAçtın. Peki\n**Ne Kadarını** Gördü?",
+      "subtitle": "Çoğu marka sahibi 'Admin' yetkisini saniyeler içinde veriyor — sonra pişman oluyor."
     },
     {
       "kind": "light",
-      "num_label": "İpucu 01/07",
-      "icon": "🎨",
-      "title": "Standart Geliştirmeler Nedir?",
-      "body": "Advantage+ Creative, yüklediğin tek bir reklamı otomatik olarak 10'dan fazla varyasyona dönüştürür: kırpma, parlaklık/kontrast düzeltme, müzik ekleme, metin şablonu, arka plan genişletme (generative expand). Her yerleşim için farklı versiyon üretir — sen görmeden yayınlanır.",
+      "num_label": "Adım 01",
+      "icon": "🔐",
+      "title": "Partner Erişimi Nedir?",
+      "body": "Business Manager'da bir ajansı 'Partner' olarak eklediğinde, kendi Business ID'siyle sadece belirlediğin varlıklara (reklam hesabı, sayfa, pixel, katalog) erişim verirsin. Tüm portföyünü değil, sadece ihtiyaç duyduğu varlığı paylaş.",
       "is_checklist": false,
-      "pill": "Tek kreatif, yerleşim başına otomatik varyasyon üretir"
+      "pill": "Kural: Asset bazlı paylaş, portföy bazlı değil."
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "İpucu 02/07",
-      "icon": "⚙️",
-      "title": "Hangisini Kapat, Hangisini Aç?",
-      "inner_html": "<div class=\"cmp-row\"><div class=\"cmp-col best\"><div class=\"flabel\">AÇIK BIRAK</div><div class=\"fval\">Görsel Geliştirme</div><div class=\"tdesc\">Parlaklık/kontrast düzeltmesi CTR'ı yükseltir</div></div><div class=\"cmp-col danger\"><div class=\"flabel\">KAPAT</div><div class=\"fval\">Metin Şablonları</div><div class=\"tdesc\">Marka fontunu bozar, güven kaybettirir</div></div></div><div class=\"cmp-row\"><div class=\"cmp-col best\"><div class=\"flabel\">AÇIK BIRAK</div><div class=\"fval\">Akıllı Kırpma</div><div class=\"tdesc\">Yerleşime göre ürünü kadrajda tutar</div></div><div class=\"cmp-col danger\"><div class=\"flabel\">KAPAT</div><div class=\"fval\">Generative Expand</div><div class=\"tdesc\">Logo ve ürün kenarlarını çarpıtabilir</div></div></div>",
-      "pill": "3 geliştirme aç, 2 geliştirme kapat kuralı"
+      "num_label": "Seviye 01",
+      "icon": "🗂️",
+      "title": "4 Yetki Seviyesi, Tek Doğru Seçim",
+      "inner_html": "<div class=\"tier-row\"><div class=\"tier-rank\">01</div><div class=\"tdesc\">Analist Erişimi<div class=\"tsec\">Sadece performans raporlarını görüntüler — hesapta değişiklik yapamaz</div></div></div><div class=\"tier-row best\"><div class=\"tier-rank\">02</div><div class=\"tdesc\">Editör Erişimi<div class=\"tsec\">Kampanya oluşturur, düzenler — ajans işbirliği için ideal seviye</div></div></div><div class=\"tier-row\"><div class=\"tier-rank\">03</div><div class=\"tdesc\">Finans Yetkilisi<div class=\"tsec\">Ödeme yöntemini görüntüler, faturalandırmayı yönetir</div></div></div><div class=\"tier-row\"><div class=\"tier-rank\">04</div><div class=\"tdesc\">Tam Admin<div class=\"tsec\">Hesap ayarlarını ve partner listesini değiştirir — asla dış ajansa verilmemeli</div></div></div>",
+      "pill": "Ajanslara varsayılan olarak Editör seviyesi yeterlidir."
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 03/07",
-      "icon": "🖼️",
-      "title": "Generative Expand Riski",
-      "body": "Arka plan genişletme, dar kreatifleri dikey/yatay formatlara yapay zekayla uzatır. Metin veya logo kenara yakınsa, Meta bu alanı 'tahmin ederek' doldurur ve çoğu zaman bozuk bir görüntü çıkar. Sadece ürün fotoğrafı ağırlıklı, metinsiz kreatiflerde güvenlidir.",
+      "num_label": "Adım 02",
+      "icon": "🔑",
+      "title": "2FA Olmadan Partner Ekleme Riski",
+      "body": "Business Manager, iki faktörlü doğrulama (2FA) aktif olmayan hesaplarla partner paylaşımını kısıtlar. Ajans tarafında 2FA zorunlu değilse, tek şifre kırılmasıyla tüm reklam hesabına sızılabilir.",
       "is_checklist": false,
-      "pill": "Metin içeren kreatiflerde generative expand'i kapat"
+      "pill": "Partner eklemeden önce 2FA durumunu kontrol et."
     },
     {
       "kind": "light",
-      "num_label": "İpucu 04/07",
-      "icon": "📝",
-      "title": "Müzik ve Metin Katmanları",
-      "body": "Ürün videolarında otomatik müzik kapalı tutulmalı, ses markası bozuluyor.\nMetin şablonu sadece Stories/Reels'te test edilmeli, Feed'de kapalı kalmalı.\nCTA buton metni her zaman manuel kontrol edilmeli, Meta'nın önerdiği varyant onaysız yayınlanmamalı.",
+      "num_label": "Adım 03",
+      "icon": "✅",
+      "title": "Paylaşmadan Önce Checklist",
+      "body": "Sadece ilgili reklam hesabını paylaş\nPixel ve katalog erişimini ayrı değerlendir\nGörev bazlı yetki seç (Admin değil)\nAjans çalışan değişiminde erişimi gözden geçir",
       "is_checklist": true,
-      "pill": "Her geliştirmeyi ayrı ayrı test et, toplu açma"
+      "pill": "4 maddeyi atlıyorsan hesabın risk altında."
     },
     {
       "kind": "dark",
-      "num_label": "İpucu 05/07",
-      "icon": "📊",
-      "title": "A/B ile Ölçmeden Karar Verme",
-      "body": "Advantage+ Creative'i kapalı ve açık iki reklam setiyle paralel test et. Minimum 3.000 gösterim eşiğine ulaştıktan sonra CTR ve CPA farkını kıyasla. Fark %5'in altındaysa kapalı tut — performans kaybı olmaz ama kreatif kontrolünü geri alırsın.",
+      "num_label": "Uyarı",
+      "icon": "⚠️",
+      "title": "En Büyük Hata: Kalıcı Admin Yetkisi",
+      "body": "Ajans projesi bitince Admin erişimi genelde unutulur. Business Manager'da aylık erişim denetimi yapmayan markaların %40'ından fazlası, ilişkisi bitmiş ajans ya da çalışanın hâlâ reklam hesabına erişimi olduğunu fark etmiyor.",
       "is_checklist": false,
-      "pill": "Fark %5'in altındaysa kapalı tut, kontrolü geri al"
+      "pill": "Proje bitince erişimi aynı gün kaldır."
     },
     {
       "kind": "cta",
-      "label": "KREATİF KONTROLÜ",
-      "title": "Kreatifinin Kontrolünü Sen Al, Meta'ya Bırakma"
+      "label": "Hesabını Şimdi Kontrol Et",
+      "title": "Partner Listeni Bugün\nGözden Geçir."
     }
   ],
-  "caption": "Meta reklamını senden habersiz değiştiriyor olabilir. Advantage+ Creative açıksa, yüklediğin görsel otomatik olarak kırpılıyor, müzik ekleniyor, metin değiştiriliyor — ve sen bunu görmeden yayınlanıyor. 👇\n\nBazı geliştirmeler satışı artırır, bazıları marka kimliğini bozar.\nHangisini açık bırakman, hangisini kapatman gerektiği bu carousel'de. 👆\n\n─────────────────────\n🎨 Standart geliştirmeler ne yapıyor (kırpma, müzik, metin, expand)\n⚙️ Açık bırak vs kapat karşılaştırması\n🖼️ Generative expand ne zaman riskli\n📝 Müzik/metin katmanı checklist'i\n📊 A/B testle doğru karar verme eşiği (%5 kuralı)\n─────────────────────\n\nEn büyük hata: Tüm geliştirmeleri varsayılan açık bırakıp hiç test etmemek. Bu, markanı Meta'nın algoritmik tahminine teslim etmek demek.\n\nKreatifin senin elinde kalsın — otomasyon yardımcı olsun, karar vermesin.\n\n💾 Kaydet — yeni kampanya kurarken kreatif ayarlarına geçmeden önce aç\n💬 Sen Advantage+ Creative'i açık mı tutuyorsun, kapalı mı? Yorumda söyle!\n\n#advantageplus #creativetesting #metaadsoptimizasyon\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Ajansına Business Manager'dan 'Admin' yetkisi mi verdin? Büyük ihtimalle hâlâ projeniz bitmiş eski bir ajans, reklam hesabına erişebiliyor. 👇\n\nBusiness Manager'da partner paylaşımı göründüğünden çok daha riskli — çünkü çoğu marka sahibi hangi yetkiyi verdiğini bile bilmiyor.\nDoğru seviyeyi seçmenin ve güvenliği sağlamanın tam yol haritası bu carousel'de. 👆\n\n─────────────────────\n🔐 Partner erişimi asset bazlı mı, portföy bazlı mı olmalı\n🗂️ 4 yetki seviyesi ve ajans için doğru seçim\n🔑 2FA olmadan partner eklemenin riski\n✅ Paylaşmadan önce 4 maddelik checklist\n⚠️ En büyük hata: unutulan Admin yetkisi\n─────────────────────\n\nEn büyük hata: Proje bittiğinde erişimi kaldırmayı unutmak. Markaların %40'ından fazlası bunu fark etmiyor.\n\nBu küçük ayar, hesabının ileride kısıtlanmasını ya da verinin yanlış ellere geçmesini önler.\n\n💾 Kaydet — yeni bir ajansla çalışmaya başlamadan önce aç\n💬 Sen ajansına hangi yetki seviyesini veriyorsun? Yorumda söyle!\n\n#businessmanager #partneraccess #metaadssecurity\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
 }
