@@ -1,65 +1,65 @@
 {
-  "topic": "Comment-to-DM (Yorum Tetikleyici) Instagram Reklamları — Otomatik Mesaj Akışı ile Etkileşimi Satışa Çevirme",
+  "topic": "Meta Ads Hesap Harcama Limiti Aşımı (Overspend) Koruması — Billing Threshold ve Ödeme Döngüsü Yönetimi",
   "is_new_topic": false,
   "new_backlog_candidates": [],
-  "special_kind": "funnel",
+  "special_kind": "tier",
   "slides": [
     {
       "kind": "hook",
-      "tag": "ETKİLEŞİM → SATIŞ",
-      "title": "Yorumun Altında\nGizli Bir **Satış Hunisi**\nVar mı?",
-      "subtitle": "Çoğu marka yorumları sadece beğeni sanıyor. Oysa her yorum, doğru kurulumla otomatik bir DM tetikleyicisi olabilir."
+      "tag": "Fatura Güvenliği • Hesap Koruması",
+      "title": "Hesabın Neden\nBirden **İkiye Katlanıyor**?",
+      "subtitle": "Billing threshold'un nasıl çalıştığını bilmezsen, beklenmedik kesintiler ve hesap kısıtlamaları seni şaşırtır."
     },
     {
       "kind": "light",
-      "num_label": "Sinyal 01",
-      "icon": "💬",
-      "title": "Yorum Tetikleyici Mekanizması Nasıl Çalışır?",
-      "body": "Kullanıcı gönderine belirli bir kelimeyi yorum olarak yazar (ör. \"FİYAT\"). Otomatik yanıt sistemi bu kelimeyi algılar ve aynı kişiye özel bir DM gönderir. DM içeriğinde link, kupon kodu veya katalog yer alabilir.",
+      "num_label": "Bilgi 01/07",
+      "icon": "💳",
+      "title": "Billing Threshold Nedir?",
+      "body": "Meta her reklam hesabına bir 'fatura eşiği' atar. Harcaman bu eşiğe ulaştığında VEYA ay sonunda — hangisi önce gelirse — ödeme yöntemin otomatik çekilir. Yeni hesaplarda bu eşik düşük başlar.",
       "is_checklist": false,
-      "pill": "Anahtar kelime = otomatik DM tetikleyici"
-    },
-    {
-      "kind": "dark",
-      "num_label": "Adım 02",
-      "icon": "🎯",
-      "title": "Doğru Anahtar Kelime Seçimi",
-      "body": "Kelime kısa, akılda kalıcı ve tek kelime olmalı. \"Evet\" veya \"Tamam\" gibi genel kelimeler kullanma; yanlış tetikleme riski yüksektir. Kelimeyi hem caption'da hem görselde net şekilde göster.",
-      "is_checklist": false,
-      "pill": "Tek kelime, net talimat = yüksek tetikleme oranı"
+      "pill": "Eşik = harcama tavanı değil, ödeme tetikleyicisi"
     },
     {
       "kind": "special",
       "background": "dark",
-      "num_label": "Huni 03",
-      "icon": "🔁",
-      "title": "Yorum-DM-Satış Hunisi Nasıl Daralır?",
-      "inner_html": "<div class=\"funnel\"><div class=\"fun-step s1f\"><div class=\"fval\">100%</div><div class=\"flabel\">Yorum Yapıldı</div></div><div class=\"fun-step s2f\"><div class=\"fval\">65%</div><div class=\"flabel\">DM Açıldı</div></div><div class=\"fun-step s3f\"><div class=\"fval\">35%</div><div class=\"flabel\">Linke Tıklandı</div></div><div class=\"fun-step s4f\"><div class=\"fval\">12%</div><div class=\"flabel\">Satın Alındı</div></div></div>",
-      "pill": "Her aşamada kayıp normal, takip et"
-    },
-    {
-      "kind": "light",
-      "num_label": "İpucu 04",
-      "icon": "⚡",
-      "title": "Yanıt Hızı Neden Kritik?",
-      "body": "İlk 5 dakika içinde gönderilen DM'ler, geç gönderilenlere göre kat kat daha yüksek dönüşüm sağlar. Manuel yanıt gecikmesi ilgiyi anında düşürür. Otomasyon kurulumu bu riski tamamen ortadan kaldırır.",
-      "is_checklist": false,
-      "pill": "5 dakika kuralı: otomasyon şart"
+      "num_label": "Seviye 02/07",
+      "icon": "📈",
+      "title": "Threshold Büyüme Basamakları",
+      "inner_html": "<div class=\"tier-row\"><div class=\"tier-rank\">01</div><div class=\"flabel\">Yeni Hesap</div><div class=\"fval\">$25</div></div><div class=\"tier-row\"><div class=\"tier-rank\">02</div><div class=\"flabel\">1. Yükseliş</div><div class=\"fval\">$50</div></div><div class=\"tier-row\"><div class=\"tier-rank\">03</div><div class=\"flabel\">2. Yükseliş</div><div class=\"fval\">$150</div></div><div class=\"tier-row\"><div class=\"tier-rank\">04</div><div class=\"flabel\">3. Yükseliş</div><div class=\"fval\">$350</div></div><div class=\"tier-row best\"><div class=\"tier-rank\">05</div><div class=\"flabel\">Olgun Hesap</div><div class=\"fval\">$750 - $1.500+</div></div>",
+      "pill": "Her sorunsuz ödeme bir sonraki basamağı açar"
     },
     {
       "kind": "dark",
-      "num_label": "Uyarı 05",
-      "icon": "⚠️",
-      "title": "En Büyük Hata: Takip Mesajı Göndermemek",
-      "body": "Kullanıcı DM'i açıp linke tıklamadıysa, 24 saat içinde tek bir hatırlatma mesajı gönder. Bu basit adım tıklama oranını belirgin şekilde artırır. Spam algılanmaması için bunu sadece bir kez yap.",
+      "num_label": "Bilgi 03/07",
+      "icon": "🔄",
+      "title": "Ödeme Döngüsü İki Tetikleyiciyle Çalışır",
+      "body": "Meta seni iki durumdan hangisi önce gerçekleşirse o anda faturalandırır: harcama threshold'a ulaştığında ya da takvim ayı kapandığında. Bu yüzden yüksek bütçeli kampanyalarda ödeme sık, düşük bütçeli hesaplarda aylık tek seferlik olabilir.",
       "is_checklist": false,
-      "pill": "Tek hatırlatma = kayıp tıklamaları geri kazan"
+      "pill": "Hangisi önce gelirse, ödeme o anda çekilir"
+    },
+    {
+      "kind": "light",
+      "num_label": "Bilgi 04/07",
+      "icon": "⚠️",
+      "title": "Overspend Normal mi?",
+      "body": "Meta'nın otomatik teklif sistemi, dağıtımı optimize ederken threshold'un biraz üzerine harcama yapabilir. Bu beklenen bir davranıştır ve tek başına hesabı askıya almaz. Asıl risk, ödeme yönteminin bu tutarı karşılayamamasıdır.",
+      "is_checklist": false,
+      "pill": "Küçük aşım panik sebebi değil, ödeme hatası sebep"
+    },
+    {
+      "kind": "dark",
+      "num_label": "Adım 05/07",
+      "icon": "🛡️",
+      "title": "Kısıtlanmayı Önleyen 4 Kural",
+      "body": "Birincil ödeme yöntemine yedek kart ekle\nKart limitini mevcut threshold'un üstünde tut\nÖdeme başarısız bildirimini anında kontrol et\nAni bütçe artışlarını kademeli yap",
+      "is_checklist": true,
+      "pill": "Yedek ödeme yöntemi = sigorta poliçen"
     },
     {
       "kind": "cta",
-      "label": "UĞUR AKKAYA DIGITAL PRO",
-      "title": "Yorumların Satışa Dönüşmesini İzle"
+      "label": "Hesap Güvenliği",
+      "title": "Hesabın Büyüdükçe\nKurallar da **Büyür**"
     }
   ],
-  "caption": "Yorumların altında para var ama çoğu marka onu görmüyor. 👇\n\nTek kelimelik bir yorum, doğru kurulumla otomatik bir satış huniye dönüşebilir.\nNasıl kurulduğunu bu carousel'de anlattım 👆\n\n─────────────────────\n💬 Anahtar kelime tetikleyici mekanizması\n🎯 Doğru kelime seçimi (ve kaçınman gerekenler)\n🔁 Yorum → DM → tıklama → satış hunisi (gerçek oranlar)\n⚡ İlk 5 dakikanın dönüşüme etkisi\n⚠️ Çoğu markanın atladığı takip mesajı hatası\n─────────────────────\n\nEn büyük hata: DM'i gönderip unutmak. Tıklamayan kullanıcıya 24 saat içinde tek bir hatırlatma, tıklama oranını ciddi şekilde artırır.\n\nBu sistemi kurmak karmaşık değil, sadece doğru sırayı bilmek gerekiyor.\n\n💾 Kaydet — kampanya için comment-to-DM akışı kurarken tekrar bak\n💬 Sen hiç yorum tetikleyici DM akışı denedin mi? Yorumda söyle!\n\n#commenttodm #instagramdm #chatbotpazarlama\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Hesabın aniden kısıtlandı mı? Çoğu zaman sebep reklam içeriği değil, fark etmediğin bir ödeme hatası. 👇\n\nBilling threshold sistemini bilmeyen e-ticaret sahipleri, büyüyen hesaplarında beklenmedik kesintilerle karşılaşıyor.\nBu carousel'de threshold'un nasıl büyüdüğünü ve seni güvende tutan 4 kuralı anlattım 👆\n\n─────────────────────\n💳 Billing threshold ödeme tetikleyicisidir, tavan değil\n📈 Eşik $25'ten $1.500+'a kademeli büyür\n🔄 Ödeme iki tetikleyiciden hangisi önce gelirse çekilir\n⚠️ Küçük overspend normaldir, panik yapma\n🛡️ 4 kuralla hesabını güvenceye al\n─────────────────────\n\nEn büyük hata: Ödeme yöntemini güncel tutmamak. Hesap kısıtlamalarının çoğu, kötü içerikten değil karşılanamayan ödemeden kaynaklanır.\n\nBu detayları bilmek, kampanyan büyürken hesabını korumanın en ucuz yolu.\n\n💾 Kaydet — bütçeni artırmadan önce tekrar oku\n💬 Sen hiç beklenmedik bir ödeme kesintisi yaşadın mı? Yorumda anlat!\n\n#billingthreshold #metaadshesabi #odemedongusu\n#metareklamlari #facebookads #dijitalpazarlama #eticaret\n#performancemarketing #eticaretsahipleri #reklamstratejisi #instagramreklamlari"
 }
