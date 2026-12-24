@@ -1,65 +1,65 @@
 {
-  "topic": "Business Portfolio Partner Erişim Seviyeleri — Ajans-Marka Hesap Paylaşımında Yetki Sınırlandırma ve Güvenlik Protokolü",
+  "topic": "Comment-to-DM (Yorum Tetikleyici) Instagram Reklamları — Otomatik Mesaj Akışı ile Etkileşimi Satışa Çevirme",
   "is_new_topic": false,
   "new_backlog_candidates": [],
-  "special_kind": "tier",
+  "special_kind": "funnel",
   "slides": [
     {
       "kind": "hook",
-      "tag": "BUSINESS MANAGER GÜVENLİĞİ",
-      "title": "Ajansına Hesabını\nAçtın. Peki\n**Ne Kadarını** Gördü?",
-      "subtitle": "Çoğu marka sahibi 'Admin' yetkisini saniyeler içinde veriyor — sonra pişman oluyor."
+      "tag": "ETKİLEŞİM → SATIŞ",
+      "title": "Yorumun Altında\nGizli Bir **Satış Hunisi**\nVar mı?",
+      "subtitle": "Çoğu marka yorumları sadece beğeni sanıyor. Oysa her yorum, doğru kurulumla otomatik bir DM tetikleyicisi olabilir."
     },
     {
       "kind": "light",
-      "num_label": "Adım 01",
-      "icon": "🔐",
-      "title": "Partner Erişimi Nedir?",
-      "body": "Business Manager'da bir ajansı 'Partner' olarak eklediğinde, kendi Business ID'siyle sadece belirlediğin varlıklara (reklam hesabı, sayfa, pixel, katalog) erişim verirsin. Tüm portföyünü değil, sadece ihtiyaç duyduğu varlığı paylaş.",
+      "num_label": "Sinyal 01",
+      "icon": "💬",
+      "title": "Yorum Tetikleyici Mekanizması Nasıl Çalışır?",
+      "body": "Kullanıcı gönderine belirli bir kelimeyi yorum olarak yazar (ör. \"FİYAT\"). Otomatik yanıt sistemi bu kelimeyi algılar ve aynı kişiye özel bir DM gönderir. DM içeriğinde link, kupon kodu veya katalog yer alabilir.",
       "is_checklist": false,
-      "pill": "Kural: Asset bazlı paylaş, portföy bazlı değil."
-    },
-    {
-      "kind": "special",
-      "background": "dark",
-      "num_label": "Seviye 01",
-      "icon": "🗂️",
-      "title": "4 Yetki Seviyesi, Tek Doğru Seçim",
-      "inner_html": "<div class=\"tier-row\"><div class=\"tier-rank\">01</div><div class=\"tdesc\">Analist Erişimi<div class=\"tsec\">Sadece performans raporlarını görüntüler — hesapta değişiklik yapamaz</div></div></div><div class=\"tier-row best\"><div class=\"tier-rank\">02</div><div class=\"tdesc\">Editör Erişimi<div class=\"tsec\">Kampanya oluşturur, düzenler — ajans işbirliği için ideal seviye</div></div></div><div class=\"tier-row\"><div class=\"tier-rank\">03</div><div class=\"tdesc\">Finans Yetkilisi<div class=\"tsec\">Ödeme yöntemini görüntüler, faturalandırmayı yönetir</div></div></div><div class=\"tier-row\"><div class=\"tier-rank\">04</div><div class=\"tdesc\">Tam Admin<div class=\"tsec\">Hesap ayarlarını ve partner listesini değiştirir — asla dış ajansa verilmemeli</div></div></div>",
-      "pill": "Ajanslara varsayılan olarak Editör seviyesi yeterlidir."
+      "pill": "Anahtar kelime = otomatik DM tetikleyici"
     },
     {
       "kind": "dark",
       "num_label": "Adım 02",
-      "icon": "🔑",
-      "title": "2FA Olmadan Partner Ekleme Riski",
-      "body": "Business Manager, iki faktörlü doğrulama (2FA) aktif olmayan hesaplarla partner paylaşımını kısıtlar. Ajans tarafında 2FA zorunlu değilse, tek şifre kırılmasıyla tüm reklam hesabına sızılabilir.",
+      "icon": "🎯",
+      "title": "Doğru Anahtar Kelime Seçimi",
+      "body": "Kelime kısa, akılda kalıcı ve tek kelime olmalı. \"Evet\" veya \"Tamam\" gibi genel kelimeler kullanma; yanlış tetikleme riski yüksektir. Kelimeyi hem caption'da hem görselde net şekilde göster.",
       "is_checklist": false,
-      "pill": "Partner eklemeden önce 2FA durumunu kontrol et."
+      "pill": "Tek kelime, net talimat = yüksek tetikleme oranı"
+    },
+    {
+      "kind": "special",
+      "background": "dark",
+      "num_label": "Huni 03",
+      "icon": "🔁",
+      "title": "Yorum-DM-Satış Hunisi Nasıl Daralır?",
+      "inner_html": "<div class=\"funnel\"><div class=\"fun-step s1f\"><div class=\"fval\">100%</div><div class=\"flabel\">Yorum Yapıldı</div></div><div class=\"fun-step s2f\"><div class=\"fval\">65%</div><div class=\"flabel\">DM Açıldı</div></div><div class=\"fun-step s3f\"><div class=\"fval\">35%</div><div class=\"flabel\">Linke Tıklandı</div></div><div class=\"fun-step s4f\"><div class=\"fval\">12%</div><div class=\"flabel\">Satın Alındı</div></div></div>",
+      "pill": "Her aşamada kayıp normal, takip et"
     },
     {
       "kind": "light",
-      "num_label": "Adım 03",
-      "icon": "✅",
-      "title": "Paylaşmadan Önce Checklist",
-      "body": "Sadece ilgili reklam hesabını paylaş\nPixel ve katalog erişimini ayrı değerlendir\nGörev bazlı yetki seç (Admin değil)\nAjans çalışan değişiminde erişimi gözden geçir",
-      "is_checklist": true,
-      "pill": "4 maddeyi atlıyorsan hesabın risk altında."
+      "num_label": "İpucu 04",
+      "icon": "⚡",
+      "title": "Yanıt Hızı Neden Kritik?",
+      "body": "İlk 5 dakika içinde gönderilen DM'ler, geç gönderilenlere göre kat kat daha yüksek dönüşüm sağlar. Manuel yanıt gecikmesi ilgiyi anında düşürür. Otomasyon kurulumu bu riski tamamen ortadan kaldırır.",
+      "is_checklist": false,
+      "pill": "5 dakika kuralı: otomasyon şart"
     },
     {
       "kind": "dark",
-      "num_label": "Uyarı",
+      "num_label": "Uyarı 05",
       "icon": "⚠️",
-      "title": "En Büyük Hata: Kalıcı Admin Yetkisi",
-      "body": "Ajans projesi bitince Admin erişimi genelde unutulur. Business Manager'da aylık erişim denetimi yapmayan markaların %40'ından fazlası, ilişkisi bitmiş ajans ya da çalışanın hâlâ reklam hesabına erişimi olduğunu fark etmiyor.",
+      "title": "En Büyük Hata: Takip Mesajı Göndermemek",
+      "body": "Kullanıcı DM'i açıp linke tıklamadıysa, 24 saat içinde tek bir hatırlatma mesajı gönder. Bu basit adım tıklama oranını belirgin şekilde artırır. Spam algılanmaması için bunu sadece bir kez yap.",
       "is_checklist": false,
-      "pill": "Proje bitince erişimi aynı gün kaldır."
+      "pill": "Tek hatırlatma = kayıp tıklamaları geri kazan"
     },
     {
       "kind": "cta",
-      "label": "Hesabını Şimdi Kontrol Et",
-      "title": "Partner Listeni Bugün\nGözden Geçir."
+      "label": "UĞUR AKKAYA DIGITAL PRO",
+      "title": "Yorumların Satışa Dönüşmesini İzle"
     }
   ],
-  "caption": "Ajansına Business Manager'dan 'Admin' yetkisi mi verdin? Büyük ihtimalle hâlâ projeniz bitmiş eski bir ajans, reklam hesabına erişebiliyor. 👇\n\nBusiness Manager'da partner paylaşımı göründüğünden çok daha riskli — çünkü çoğu marka sahibi hangi yetkiyi verdiğini bile bilmiyor.\nDoğru seviyeyi seçmenin ve güvenliği sağlamanın tam yol haritası bu carousel'de. 👆\n\n─────────────────────\n🔐 Partner erişimi asset bazlı mı, portföy bazlı mı olmalı\n🗂️ 4 yetki seviyesi ve ajans için doğru seçim\n🔑 2FA olmadan partner eklemenin riski\n✅ Paylaşmadan önce 4 maddelik checklist\n⚠️ En büyük hata: unutulan Admin yetkisi\n─────────────────────\n\nEn büyük hata: Proje bittiğinde erişimi kaldırmayı unutmak. Markaların %40'ından fazlası bunu fark etmiyor.\n\nBu küçük ayar, hesabının ileride kısıtlanmasını ya da verinin yanlış ellere geçmesini önler.\n\n💾 Kaydet — yeni bir ajansla çalışmaya başlamadan önce aç\n💬 Sen ajansına hangi yetki seviyesini veriyorsun? Yorumda söyle!\n\n#businessmanager #partneraccess #metaadssecurity\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
+  "caption": "Yorumların altında para var ama çoğu marka onu görmüyor. 👇\n\nTek kelimelik bir yorum, doğru kurulumla otomatik bir satış huniye dönüşebilir.\nNasıl kurulduğunu bu carousel'de anlattım 👆\n\n─────────────────────\n💬 Anahtar kelime tetikleyici mekanizması\n🎯 Doğru kelime seçimi (ve kaçınman gerekenler)\n🔁 Yorum → DM → tıklama → satış hunisi (gerçek oranlar)\n⚡ İlk 5 dakikanın dönüşüme etkisi\n⚠️ Çoğu markanın atladığı takip mesajı hatası\n─────────────────────\n\nEn büyük hata: DM'i gönderip unutmak. Tıklamayan kullanıcıya 24 saat içinde tek bir hatırlatma, tıklama oranını ciddi şekilde artırır.\n\nBu sistemi kurmak karmaşık değil, sadece doğru sırayı bilmek gerekiyor.\n\n💾 Kaydet — kampanya için comment-to-DM akışı kurarken tekrar bak\n💬 Sen hiç yorum tetikleyici DM akışı denedin mi? Yorumda söyle!\n\n#commenttodm #instagramdm #chatbotpazarlama\n#metareklamlari #facebookads #dijitalpazarlama #eticaret #performancemarketing #eticaretsahipleri #reklamstratejisi"
 }

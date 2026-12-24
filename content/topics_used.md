@@ -108,6 +108,7 @@ Yeni bir carousel üretildiğinde, aşağıya yeni bir satır olarak eklenmelidi
 | 101 | Bundle/Paket Ürün Dinamik Reklamları — Çoklu Ürün Kombinasyonlu DPA Stratejisi | 7 | Otomatik üretildi (2026-12-20) |
 | 102 | Advantage+ Creative (Standart Geliştirmeler) — Hangi Otomatik Kreatif Müdahalelerini Kapatmalısın | 7 | Otomatik üretildi (2026-12-21) |
 | 103 | Business Portfolio Partner Erişim Seviyeleri — Ajans-Marka Hesap Paylaşımında Yetki Sınırlandırma ve Güvenlik Protokolü | 7 | Otomatik üretildi (2026-12-23) |
+| 104 | Comment-to-DM (Yorum Tetikleyici) Instagram Reklamları — Otomatik Mesaj Akışı ile Etkileşimi Satışa Çevirme | 7 | Otomatik üretildi (2026-12-24) |
 
 ---
 
